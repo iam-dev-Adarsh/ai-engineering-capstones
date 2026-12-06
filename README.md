@@ -20,8 +20,10 @@ The plan, in order. Each one leans on the one before it:
 8. A knowledge base my coding agent keeps up to date
 9. A model service with a fallback
 
-Status right now: capstone 1 in progress (step 1 of 5 done), everything else
-not started. I'll keep this line honest.
+Status right now: capstone 1 built end to end (val loss 1.587 vs the 2.0
+target, attention head matching PyTorch at 1.79e-07). The ownership pass —
+rewriting each step by hand and passing the interview grill — is in progress.
+Everything else not started. I'll keep this line honest.
 
 Each folder has its own README saying what the brief asked, what I built, and what
 I actually learned along the way. Those READMEs are the real content of this repo.

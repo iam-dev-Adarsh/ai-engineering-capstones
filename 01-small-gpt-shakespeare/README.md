@@ -2,54 +2,68 @@
 
 ## What the brief asked
 
-Build a small GPT that trains on Tiny Shakespeare (char-level), gets val loss
-under 2.0, and prove I actually understand attention by implementing a head
-myself and matching PyTorch's output to 1e-5. Five steps: data + baseline,
-attention, the transformer block, training to target, then the writeup.
+A character-level GPT written line by line in PyTorch, trained on Tiny
+Shakespeare, with three proof points: validation loss under 2.0 (the bigram
+sits near 2.5), a hand-written attention head matching PyTorch's
+scaled_dot_product_attention to 1e-5, and a fixed seed giving the same 500
+characters every time. Five steps: data + bigram baseline, attention head,
+the block and the stack, a position-embeddings ablation, and a generation
+loop with temperature / top-k / top-p.
 
-## Where I am
+## What's here
 
-Step 1 of 5. Not done yet, and I'll update this as I go.
-
-## What I built (so far)
-
-- `tokenizer.py` — character tokenizer. 65-char vocab built from the text
-  itself, `encode`/`decode` round-trip checked lossless.
-- `bigram.py` — the baseline model. One 65x65 embedding table: look up the
-  previous character, get logits for the next one. Trained 5000 steps with
-  batches, cross-entropy, and autoregressive sampling — the exact same
-  training loop the GPT will use later.
+- `tokenizer.py` — character tokenizer, 65-char vocab, round-trip checked.
+- `bigram.py` — the baseline: one 65x65 table of next-character logits.
+- `attention_head.py` — one causal attention head (queries, keys, values,
+  sqrt scaling, mask) checked against `torch.nn.functional.scaled_dot_product_attention`.
+- `model.py` — the GPT: token + learned position embeddings, 4 blocks
+  (layer norm, multi-head attention, MLP, residuals), 841,216 parameters.
+- `train.py` — training loop, 90/10 split, AdamW, warmup + cosine decay.
+  `--no-pos` trains the ablation variant with position embeddings removed.
+- `generate.py` — sampling with temperature, top-k and top-p from a fixed seed.
 - `data/tinyshakespeare.txt` — Karpathy's Tiny Shakespeare, ~1.1M characters.
-- `outputs/bigram_results.txt` — losses and a sample, for the record.
+- `outputs/` — checkpoints, training logs, generated samples. Real runs, not examples.
 
-Numbers so far (real, measured):
+## Results
 
-| model | train loss | val loss |
-|---|---|---|
-| bigram baseline | 2.476 | 2.507 |
+Measured on a RTX 3050 Ti, 5000 steps, batch 64, block size 256:
 
-Target for the finished GPT: val loss < 2.0. Not there yet.
+| model | train loss | val loss | time |
+|---|---|---|---|
+| bigram baseline | 2.476 | 2.507 | seconds |
+| GPT, learned position embeddings | 1.373 | **1.587** | 7.5 min |
+| GPT, position embeddings removed | 1.469 | 1.687 | 7.5 min |
 
-## What I learned
+Proof points:
 
-The bigram sample is the most useful thing I built this week. Every character
-sits in a plausible neighborhood — spaces roughly where spaces go — and nothing
-means anything. That's what one character of context buys you, and it made the
-need for attention concrete instead of decorative.
+- attention head vs PyTorch sdpa: max abs diff **1.79e-07** (bar was 1e-5)
+- same seed twice: byte-identical 500 characters, PASS
+- target val loss was < 2.0: hit 1.587
 
-The bigram is also the floor. Interviewers ask "what's your baseline?" before
-they ask anything else, and now I have a real number to beat instead of a vibe.
+## The step 04 finding
 
-Also learned: the training loop (random batches, cross-entropy on next-char
-prediction, sample to check the model) is not GPT-specific. I rehearsed it on a
-model small enough to hold in my head, so when I write the transformer it's
-already muscle memory.
+Removing position embeddings cost only 0.10 nats, less than most people
+expect. The reason is worth knowing: attention without position embeddings
+is not completely position-blind, because the causal mask itself leaks order
+— a token at position 7 can see exactly 7 tokens and nothing else, so the
+mask's shape tells it where it stands. Position embeddings still help (the
+numbers say so), but the mask is doing quiet positional work on its own.
 
 ## How to run
 
 ```
-python tokenizer.py   # sanity check the vocab
-python bigram.py      # train the baseline, writes outputs/bigram_results.txt
+python attention_head.py                                  # the 1e-5 check
+python train.py                                           # train (writes outputs/gpt.pt)
+python train.py --no-pos --out outputs/gpt_nopos.pt       # step 04 ablation
+python generate.py                                        # 3 sampling settings + seed check
 ```
 
-Needs Python 3.12 + PyTorch. Runs fine on CPU, faster on GPU.
+Python 3.12 + PyTorch with CUDA. CPU works but slowly.
+
+## Study plan for this capstone
+
+This code is the reference build for the insideout Transformers capstone. I
+own it by re-deriving it, not by reading it: each step gets rewritten by hand
+from a blank file, run, and then grilled in my own words. When I can explain
+a line cold, it's mine; until then it's just files. Rewrite and grill notes
+go here as they happen.

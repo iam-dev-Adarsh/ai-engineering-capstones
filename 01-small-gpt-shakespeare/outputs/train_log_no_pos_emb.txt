@@ -1,0 +1,12 @@
+step     0 | lr 1.00e-05 | train 4.2585 | val 4.2614
+step   500 | lr 9.85e-04 | train 2.2916 | val 2.3471
+step  1000 | lr 9.27e-04 | train 1.8689 | val 2.0176
+step  1500 | lr 8.31e-04 | train 1.6811 | val 1.8474
+step  2000 | lr 7.05e-04 | train 1.6065 | val 1.7827
+step  2500 | lr 5.64e-04 | train 1.5581 | val 1.7639
+step  3000 | lr 4.22e-04 | train 1.5348 | val 1.7323
+step  3500 | lr 2.93e-04 | train 1.5134 | val 1.7221
+step  4000 | lr 1.89e-04 | train 1.4925 | val 1.7001
+step  4500 | lr 1.23e-04 | train 1.4775 | val 1.6854
+step  4999 | lr 1.00e-04 | train 1.4723 | val 1.6901
+no_pos_emb | final train 1.4692 | final val 1.6868 | 452s

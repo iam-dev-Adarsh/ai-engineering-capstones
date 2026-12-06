@@ -1,0 +1,65 @@
+=== settings: {'temperature': 0.8} ===
+
+
+ANGELO:
+And come, which we the did that you will graves
+Be gatens bar him foul comming are that and away,
+And hand a wizong heavens, to the heart mile,
+But, and if the neciety time in overs,
+He will not pity and self and that the he course.
+
+Second Citizen:
+He's not not of this deserved the like again.
+In he have I beseech me, so we we had now poor
+of his but that noble the so;
+And he must with all of which Prince, how that is borrow
+but and dare the Eardward in courteal tears,
+It me from the w
+
+=== settings: {'temperature': 1.0, 'top_k': 20} ===
+
+
+All thy bridle?
+
+STANLEY:
+He made the way to take and my day,
+And bar higher will her back that ane away,
+And hand a wizong heavens, to that I covert;
+And that misters, hein late: therevens, and the next
+As wanter like to early humbled him speak;
+Signiciety. Herefore you patiently
+More you, like again the kingdom is all'd.
+
+FLORIZEL:
+No, gentle so more for under hands the fire;
+And he must with all of whipe are?
+
+KING EDWARD IV:
+Brother accards.
+When hath match be to mark.
+
+CORIOLANUS:
+Why lord
+
+=== settings: {'temperature': 0.9, 'top_p': 0.9} ===
+
+
+All that you world, is not the disposition of and read
+My have our armither us hath been to lady,
+But when you, not to my most of the king.
+
+BENVOLIO:
+I this the receive months is the or the death.
+
+BRUTUS:
+What well in you with she course to children
+With in love us of doth lives him.
+
+LEONTES:
+If you have your prince to the purpose in him.
+
+LEONTES:
+No, gentle have the power this heart the daughter;
+If the rest my wife and such still is a honour,
+And he matter courtes and your to changed are.
+=== reproducibility check: same seed twice -> identical output. PASS ===

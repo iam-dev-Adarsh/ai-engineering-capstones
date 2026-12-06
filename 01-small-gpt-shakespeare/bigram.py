@@ -13,7 +13,8 @@ descent instead of counting, but it learns exactly the same object.
 
 Why cross-entropy: the model outputs a score per possible next char, softmax
 turns scores into a probability distribution, cross-entropy measures how much
-probability mass it put on the actual next char. Lower = more surprised less.
+probability mass it put on the actual next char. Lower loss = the model was
+less surprised by the data.
 """
 
 import torch

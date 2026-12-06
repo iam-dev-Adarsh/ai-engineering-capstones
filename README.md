@@ -25,5 +25,18 @@ target, attention head matching PyTorch at 1.79e-07). The ownership pass —
 rewriting each step by hand and passing the interview grill — is in progress.
 Everything else not started. I'll keep this line honest.
 
+## How this repo runs
+
+Standards borrowed from how a good remote team actually works:
+
+- Every deliverable ships with proof: tests that pass in CI, or numbers from
+  real runs. No claim in a README without a measurement behind it.
+- Failures get documented, not hidden. When a bug gets caught, the writeup
+  goes in the README next to the fix.
+- Lint and tests run in CI on every push. Green before moving on.
+- Small commits, honest messages, status lines that say where things really are.
+- Anything I can't explain cold doesn't count as done. The interview grill is
+  the acceptance review.
+
 Each folder has its own README saying what the brief asked, what I built, and what
 I actually learned along the way. Those READMEs are the real content of this repo.

@@ -1,0 +1,31 @@
+steps: 5000
+block_size: 8
+batch_size: 32
+train loss: 2.4757
+val loss: 2.5068
+
+--- sample ---
+
+Yeand momarraste, pir heanc; m.
+MPORENG t, s LOUEl murecotomeros.
+The tlintath, IULO the sh atast heporat ame allibloitil.
+Whene irihif mea thitim my n ane,-OLuer ciesh I pr han jenors chartyofr y gheforefaiouind and leir t s my l.
+
+Whre:
+Scknd hr hi'l aun langntant tiru d as!
+LY: d nos:
+
+LERLLAUKI blyoreag, thent hymarons.
+
+Counoket amave! wisinoliee;
+Nut he willls
+
+
+Wayshe me mee grit byry bepe, wahy m merain
+HAnd d.
+ENG't wer ise tse RSain:
+Towhe pt t l.
+Bonnd
+HAstolleas li! tw
+M:
+Tharus t t,

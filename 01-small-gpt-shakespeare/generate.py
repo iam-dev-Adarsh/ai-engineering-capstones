@@ -23,7 +23,6 @@ checkable -- brief requirement, and every eval you ever run depends on it.
 
 import torch
 import torch.nn.functional as F
-
 from model import GPT
 from tokenizer import CharTokenizer
 

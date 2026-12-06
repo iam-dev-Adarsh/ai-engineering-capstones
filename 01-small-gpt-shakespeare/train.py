@@ -20,7 +20,6 @@ import math
 import time
 
 import torch
-
 from model import GPT
 from tokenizer import CharTokenizer
 
@@ -70,7 +69,9 @@ def main():
     torch.manual_seed(1337)
 
     tok = CharTokenizer.from_file(DATA_PATH)
-    data = torch.tensor(tok.encode(open(DATA_PATH, encoding="utf-8").read()), dtype=torch.long)
+    with open(DATA_PATH, encoding="utf-8") as f:
+        text = f.read()
+    data = torch.tensor(tok.encode(text), dtype=torch.long)
     n = int(0.9 * len(data))
     train_data, val_data = data[:n], data[n:]
     print(f"vocab {tok.vocab_size} | train {len(train_data):,} | val {len(val_data):,} chars")

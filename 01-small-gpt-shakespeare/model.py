@@ -55,7 +55,7 @@ class MultiHeadAttention(nn.Module):
         v = v.view(B, T, self.n_head, self.head_size).transpose(1, 2)
 
         att = q @ k.transpose(-2, -1) / math.sqrt(self.head_size)  # (B,nh,T,T)
-        att = att.masked_fill(self.mask[:, :, :T, :T] == 0, float("-inf"))
+        att = att.masked_fill(self.mask[0, 0, :T, :T] == 0, float("-inf"))
         att = F.softmax(att, dim=-1)
         att = F.dropout(att, p=self.dropout, training=self.training)
         y = att @ v  # (B,nh,T,hs)
@@ -107,7 +107,7 @@ class GPT(nn.Module):
 
     def forward(self, idx, targets=None):
         B, T = idx.shape
-        assert T <= self.block_size
+        assert self.block_size >= T
         x = self.tok_emb(idx)  # (B,T,C)
         if self.use_pos_emb:
             pos = torch.arange(T, device=idx.device)

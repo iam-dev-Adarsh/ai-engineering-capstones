@@ -56,9 +56,21 @@ python attention_head.py                                  # the 1e-5 check
 python train.py                                           # train (writes outputs/gpt.pt)
 python train.py --no-pos --out outputs/gpt_nopos.pt       # step 04 ablation
 python generate.py                                        # 3 sampling settings + seed check
+python -m pytest 01-small-gpt-shakespeare -q              # the proof points as tests (CI runs these)
 ```
 
 Python 3.12 + PyTorch with CUDA. CPU works but slowly.
+
+## A bug worth documenting
+
+The causal-mask test caught something the sdpa comparison could not. In
+PyTorch, `masked_fill` with a mask of MORE dimensions than the tensor returns
+the mask's shape: a (B,T,T) attention matrix filled through a (1,1,T,T) mask
+became (1,1,T,T), silently reshaping what came after. The sdpa check still
+passed because broadcasting happened to line the two up element for element.
+The test comparing "change the last token, earlier outputs must not move"
+caught it in one run. Fix: slice the mask down to (T,T) so the tensor can
+never grow a dimension. The test stays in the suite as the guard.
 
 ## Study plan for this capstone
 

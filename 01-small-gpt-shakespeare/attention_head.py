@@ -54,7 +54,9 @@ class CausalSelfAttentionHead(nn.Module):
 
         # every query scores every key: (B,T,hs) @ (B,hs,T) -> (B,T,T)
         att = q @ k.transpose(-2, -1) / math.sqrt(k.size(-1))
-        att = att.masked_fill(self.mask[:, :, :T, :T] == 0, float("-inf"))
+        # slice the mask down to (T,T) -- a (1,1,T,T) mask would broadcast
+        # this 3-dim tensor up to 4 dims and scramble the shape
+        att = att.masked_fill(self.mask[0, 0, :T, :T] == 0, float("-inf"))
         att = F.softmax(att, dim=-1)  # rows sum to 1: how much each position
         #                             takes from each earlier position
         return att @ v  # (B,T,T) @ (B,T,hs) -> (B,T,hs): the mixed values

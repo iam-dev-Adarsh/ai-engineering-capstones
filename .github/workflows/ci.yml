@@ -1,0 +1,19 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # cpu torch is plenty: every test runs in seconds on tiny tensors
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install pytest ruff
+      - run: ruff check .
+      - run: pytest 01-small-gpt-shakespeare -q

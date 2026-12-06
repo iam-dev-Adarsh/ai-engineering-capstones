@@ -19,9 +19,8 @@ less surprised by the data.
 
 import torch
 import torch.nn as nn
-from torch.nn import functional as F
-
 from tokenizer import CharTokenizer
+from torch.nn import functional as F
 
 # ---- data ----
 DATA_PATH = "data/tinyshakespeare.txt"

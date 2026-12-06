@@ -62,7 +62,7 @@ Python 3.12 + PyTorch with CUDA. CPU works but slowly.
 
 ## Study plan for this capstone
 
-This code is the reference build for the insideout Transformers capstone. I
+This code is the reference build for a from-scratch character-level GPT. I
 own it by re-deriving it, not by reading it: each step gets rewritten by hand
 from a blank file, run, and then grilled in my own words. When I can explain
 a line cold, it's mine; until then it's just files. Rewrite and grill notes

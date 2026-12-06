@@ -2,7 +2,7 @@
 
 My AI engineering capstones, built one at a time.
 
-I'm working through the insideout.sh AI engineering track with one rule: if I can't
+One rule for everything in this repo: if I can't
 explain how something works in my own words, I haven't finished it. So everything
 here gets built from scratch, the code is mine, and at the end of every capstone I
 grill myself on the interview questions until I can answer them cold.

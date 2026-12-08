@@ -17,6 +17,7 @@ records each source run.
 - [Agent architecture](concepts/agent-architecture.md)
 - [Agent evaluation](concepts/agent-evaluation.md)
 - [Agent loops](concepts/agent-loops.md)
+- [Disputed metrics](concepts/disputed-metrics.md)
 - [Least privilege](concepts/least-privilege.md)
 - [Prompt injection](concepts/prompt-injection.md)
 - [Read-only data access](concepts/read-only-data-access.md)
@@ -34,4 +35,5 @@ records each source run.
 - [Uniform Resource Identifiers](sources/sqlite-read-only-uris.md)
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](sources/swe-agent-paper.md)
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](sources/swe-bench-paper.md)
+- [Synthetic report A: fixed tool-agent benchmark](sources/synthetic-metric-report-a.md)
 <!-- GENERATED PAGES END -->

@@ -16,6 +16,7 @@ records each source run.
 <!-- GENERATED PAGES START -->
 - [Agent architecture](concepts/agent-architecture.md)
 - [Agent evaluation](concepts/agent-evaluation.md)
+- [Agent loops](concepts/agent-loops.md)
 - [Least privilege](concepts/least-privilege.md)
 - [Prompt injection](concepts/prompt-injection.md)
 - [Tool calling](concepts/tool-calling.md)
@@ -28,4 +29,5 @@ records each source run.
 - [Function calling](sources/openai-function-calling.md)
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md)
 - [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md)
+- [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md)
 <!-- GENERATED PAGES END -->

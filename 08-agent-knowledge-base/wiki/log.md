@@ -24,3 +24,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `386764590bbd91785dba8c3749748297582134d14cb1cc0a31b97252fc1777e2`.
 
 - 2026-12-08 — Ingested [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md); updated [least-privilege](concepts/least-privilege.md), [prompt-injection](concepts/prompt-injection.md); raw SHA-256 `9eb6facf5e7e432db2502ff218375a6b4425727ae7af5b2b6ce03d51e13e0e24`.
+
+- 2026-12-08 — Ingested [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md); updated [agent-loops](concepts/agent-loops.md); raw SHA-256 `0605ae351dfe07166321d45b3f0de17ecd9733d9bad794e75cacfc15724ee2b3`.

@@ -17,5 +17,6 @@ records each source run.
 - [Agent architecture](concepts/agent-architecture.md)
 - [Agent evaluation](concepts/agent-evaluation.md)
 - [Reliable tool-using LLM agents](overview.md)
+- [AgentBench: Evaluating LLMs as Agents](sources/agentbench-paper.md)
 - [Building effective AI agents](sources/anthropic-building-effective-agents.md)
 <!-- GENERATED PAGES END -->

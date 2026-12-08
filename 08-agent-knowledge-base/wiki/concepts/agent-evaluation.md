@@ -14,3 +14,17 @@ updated: 2026-12-08
 - **Source date:** 2026-10-09
 - **Source:** [Building effective AI agents](../sources/anthropic-building-effective-agents.md).
 - **Scope:** Engineering guidance, not a universal measured effect.
+
+### eight-environments
+
+- **Claim:** AgentBench is described as a multidimensional benchmark with eight distinct interactive environments.
+- **Source date:** 2025-10-04
+- **Source:** [AgentBench: Evaluating LLMs as Agents](../sources/agentbench-paper.md).
+- **Scope:** The benchmark described in arXiv version 3.
+
+### failure-causes
+
+- **Claim:** The paper identifies weak long-term reasoning, decision-making, and instruction following as common obstacles for usable agents.
+- **Source date:** 2025-10-04
+- **Source:** [AgentBench: Evaluating LLMs as Agents](../sources/agentbench-paper.md).
+- **Scope:** Failure analysis reported by the authors.

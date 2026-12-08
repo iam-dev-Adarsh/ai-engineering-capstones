@@ -19,6 +19,7 @@ records each source run.
 - [Agent loops](concepts/agent-loops.md)
 - [Least privilege](concepts/least-privilege.md)
 - [Prompt injection](concepts/prompt-injection.md)
+- [Read-only data access](concepts/read-only-data-access.md)
 - [Tool calling](concepts/tool-calling.md)
 - [Reliable tool-using LLM agents](overview.md)
 - [AgentBench: Evaluating LLMs as Agents](sources/agentbench-paper.md)
@@ -30,4 +31,5 @@ records each source run.
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md)
 - [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md)
 - [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md)
+- [Uniform Resource Identifiers](sources/sqlite-read-only-uris.md)
 <!-- GENERATED PAGES END -->

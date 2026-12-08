@@ -28,3 +28,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md); updated [agent-loops](concepts/agent-loops.md); raw SHA-256 `0605ae351dfe07166321d45b3f0de17ecd9733d9bad794e75cacfc15724ee2b3`.
 
 - 2026-12-08 — Ingested [Uniform Resource Identifiers](sources/sqlite-read-only-uris.md); updated [read-only-data-access](concepts/read-only-data-access.md); raw SHA-256 `5b2aaecf12370a4042c829660ed677f28633c945d2cae958fb663bc1ed904d82`.
+
+- 2026-12-08 — Ingested [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](sources/swe-agent-paper.md); updated [agent-architecture](concepts/agent-architecture.md), [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `0d5d892d6bd579b9426d230a02d64b23250e9f06517569ba8019fddd972e5406`.

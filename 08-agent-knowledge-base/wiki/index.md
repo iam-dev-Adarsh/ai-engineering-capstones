@@ -32,4 +32,5 @@ records each source run.
 - [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md)
 - [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md)
 - [Uniform Resource Identifiers](sources/sqlite-read-only-uris.md)
+- [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](sources/swe-agent-paper.md)
 <!-- GENERATED PAGES END -->

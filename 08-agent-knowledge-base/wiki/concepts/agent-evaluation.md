@@ -49,3 +49,10 @@ updated: 2026-12-08
 - **Source date:** 2024-05-30
 - **Source:** [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../sources/osworld-paper.md).
 - **Scope:** The benchmark design described by the authors.
+
+### interface-affects-performance
+
+- **Claim:** The authors report that interface design can affect agent behavior and performance on software tasks.
+- **Source date:** 2024-11-11
+- **Source:** [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../sources/swe-agent-paper.md).
+- **Scope:** The SWE-agent evaluation setting.

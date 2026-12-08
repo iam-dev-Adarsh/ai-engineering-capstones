@@ -8,8 +8,7 @@ updated: 2026-12-08
 
 Topic: reliable, safe tool-using LLM agents.
 
-Read [the overview](overview.md) for scope and navigation. The [ingestion log](log.md)
-records each source run.
+The [ingestion log](log.md) records each source run.
 
 ## Pages
 

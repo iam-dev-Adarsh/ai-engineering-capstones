@@ -20,3 +20,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning](sources/mrkl-systems-paper.md); updated [agent-architecture](concepts/agent-architecture.md); raw SHA-256 `8a22dceeac53f1dcb6af3871984c6acc05c14f1ef09a0e2e7e48f8b3f0c51d31`.
 
 - 2026-12-08 — Ingested [Function calling](sources/openai-function-calling.md); updated [tool-calling](concepts/tool-calling.md); raw SHA-256 `d51f587f6aee24400bb200d059dc07210d3f49727894545f566347abb4dc4c00`.
+
+- 2026-12-08 — Ingested [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `386764590bbd91785dba8c3749748297582134d14cb1cc0a31b97252fc1777e2`.

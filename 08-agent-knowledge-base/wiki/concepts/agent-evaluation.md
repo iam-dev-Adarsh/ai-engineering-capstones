@@ -35,3 +35,17 @@ updated: 2026-12-08
 - **Source date:** 2024-11-24
 - **Source:** [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../sources/agentdojo-paper.md).
 - **Scope:** The benchmark inventory in arXiv version 3.
+
+### 369-computer-tasks
+
+- **Claim:** The paper introduces a benchmark of 369 computer tasks involving real web and desktop applications.
+- **Source date:** 2024-05-30
+- **Source:** [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../sources/osworld-paper.md).
+- **Scope:** The OSWorld benchmark described in arXiv version 2.
+
+### execution-based-checks
+
+- **Claim:** OSWorld tasks include initial-state setups and custom execution-based evaluation scripts intended to make evaluation reproducible.
+- **Source date:** 2024-05-30
+- **Source:** [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](../sources/osworld-paper.md).
+- **Scope:** The benchmark design described by the authors.

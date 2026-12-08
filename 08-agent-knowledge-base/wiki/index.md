@@ -25,4 +25,5 @@ records each source run.
 - [Gorilla: Large Language Model Connected with Massive APIs](sources/gorilla-paper.md)
 - [MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning](sources/mrkl-systems-paper.md)
 - [Function calling](sources/openai-function-calling.md)
+- [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md)
 <!-- GENERATED PAGES END -->

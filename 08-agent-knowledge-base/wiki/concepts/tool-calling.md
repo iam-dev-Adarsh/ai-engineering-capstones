@@ -28,3 +28,10 @@ updated: 2026-12-08
 - **Source date:** 2026-12-08
 - **Source:** [Function calling](../sources/openai-function-calling.md).
 - **Scope:** The guide's five-step tool-calling sequence.
+
+### toolllm-retriever
+
+- **Claim:** ToolLLM pairs a tool-use model with an API retriever to recommend tools for instructions.
+- **Source date:** 2023-10-03
+- **Source:** [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](../sources/toolbench-paper.md).
+- **Scope:** The framework described in the paper.

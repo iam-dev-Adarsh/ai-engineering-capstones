@@ -38,3 +38,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [Synthetic report B: fixed tool-agent benchmark](sources/synthetic-metric-report-b.md); updated [disputed-metrics](concepts/disputed-metrics.md); raw SHA-256 `2dc298a81a90c1391272ad8f99f821e0c872d31300eaf8e4c0416ec9116def27`.
 
 - 2026-12-08 — Ingested [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](sources/tau-bench-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `bfc91c5c9530379483ea085b309e5904020be07b74020493749fd13f39e31e09`.
+
+- 2026-12-08 — Ingested [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](sources/toolbench-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md), [tool-calling](concepts/tool-calling.md); raw SHA-256 `ad4ac34366ee1373184a471dfb3f2849b42e28b11bff34d95b749ba77138fb4d`.

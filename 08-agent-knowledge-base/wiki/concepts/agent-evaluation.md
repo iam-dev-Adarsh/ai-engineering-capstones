@@ -84,3 +84,12 @@ updated: 2026-12-08
 - **Source date:** 2024-06-17
 - **Source:** [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](../sources/tau-bench-paper.md).
 - **Scope:** The paper's evaluation method.
+
+### toolbench-corpus-size
+
+- **Claim:** The paper reports that ToolBench collected 16,464 RESTful APIs across 49 categories.
+- **Source date:** 2023-10-03
+- **Source:** [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](../sources/toolbench-paper.md).
+- **Scope:** The dataset described in the paper's v2 abstract.
+- **Metric key:** `toolbench.api-count.v1`
+- **Reported value:** 16464 APIs

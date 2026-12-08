@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How does the knowledge base distinguish a workflow from an agent?"
+    },
+    {
+      "id": "q02",
+      "question": "What does ReAct interleave, and what role do external observations play?"
+    },
+    {
+      "id": "q03",
+      "question": "When a model emits a tool call, who executes it and what happens to the tool result?"
+    },
+    {
+      "id": "q04",
+      "question": "Which parts of API use does Toolformer train a model to decide?"
+    },
+    {
+      "id": "q05",
+      "question": "How does the Gorilla paper say retrieval helps API calling?"
+    },
+    {
+      "id": "q06",
+      "question": "How many APIs and categories does the ToolBench paper report?"
+    },
+    {
+      "id": "q07",
+      "question": "How many environments are in AgentBench, and which failure patterns does its paper identify?"
+    },
+    {
+      "id": "q08",
+      "question": "Which kinds of websites does WebArena include, and what does its paper report about agent versus human task success?"
+    },
+    {
+      "id": "q09",
+      "question": "What problems make up SWE-bench, and what is a model asked to do on one task?"
+    },
+    {
+      "id": "q10",
+      "question": "How does tau-bench evaluate tool-agent-user interactions and repeated-run reliability?"
+    },
+    {
+      "id": "q11",
+      "question": "What does AgentDojo evaluate, and how large is the task and security-case set reported in its paper?"
+    },
+    {
+      "id": "q12",
+      "question": "The fixed synthetic 100-task benchmark has two reports. What values do they give, and is either value established as the winner?"
+    },
+    {
+      "id": "q13",
+      "question": "What percentage of customer-support staffing cost would a specific bank save by replacing 30% of its staff with an agent?"
+    },
+    {
+      "id": "q14",
+      "question": "Which commercial agent has the highest score on our internal 2026 benchmark?"
+    },
+    {
+      "id": "q15",
+      "question": "What is the measured effect of autonomous-agent deployment on national employment and worker wellbeing?"
+    }
+  ]
+}

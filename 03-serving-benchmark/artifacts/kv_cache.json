@@ -1,0 +1,35 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_dimensions": {
+    "layers": 24,
+    "key_value_heads": 2,
+    "key_head_dimension": 64,
+    "value_head_dimension": 64,
+    "key_cache_bytes_per_element": 2,
+    "value_cache_bytes_per_element": 2
+  },
+  "server_settings": {
+    "slots": 8,
+    "tokens_per_slot": 4096,
+    "total_context_tokens": 32768,
+    "cache_type_k": "f16",
+    "cache_type_v": "f16",
+    "llama_cpp_build": "b13065 (5bc3f57a4)"
+  },
+  "calculation": {
+    "bytes_per_token": "24 layers * 2 KV heads * 64 K dimensions * 2 K/V tensors * 2 bytes = 12288",
+    "bytes_per_slot": 50331648,
+    "mib_per_slot": 48,
+    "expected_total_bytes": 402653184,
+    "expected_total_mib": 384
+  },
+  "server_report": {
+    "reported_total_mib": 384,
+    "reported_key_cache_mib": 192,
+    "reported_value_cache_mib": 192,
+    "reported_cells": 4096,
+    "reported_sequences": 8
+  },
+  "absolute_difference_percent": 0
+}

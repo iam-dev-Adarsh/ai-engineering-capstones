@@ -1,0 +1,12 @@
+[
+  "01-small-gpt-shakespeare/README.md",
+  "02-lora-banking77/README.md",
+  "02-lora-banking77/artifacts/results.md",
+  "03-serving-benchmark/README.md",
+  "03-serving-benchmark/artifacts/results.md",
+  "04-support-desk-pipeline/README.md",
+  "04-support-desk-pipeline/artifacts/results.md",
+  "05-model-eval-report/README.md",
+  "05-model-eval-report/artifacts/results.md",
+  "README.md"
+]

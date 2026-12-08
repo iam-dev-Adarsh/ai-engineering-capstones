@@ -1,0 +1,2413 @@
+{
+  "dataset": "databricks/databricks-dolly-15k",
+  "rows_requested": 300,
+  "rows_replayed": 300,
+  "outage_seconds": 60,
+  "outage_trigger_after_started_requests": 150,
+  "successes": 300,
+  "success_rate": 1.0,
+  "meets_99_percent_target": true,
+  "generated_at": "2026-12-08T14:38:55.359238+00:00",
+  "requests": [
+    {
+      "index": 0,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2670.913,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 1,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2399.624,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 2,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4135.509,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 3,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4455.946,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 4,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 930.5,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 5,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3847.979,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 6,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5302.946,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 7,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1260.463,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 8,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2940.465,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 9,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5005.758,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 10,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6624.887,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 11,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 7027.442,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 12,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6328.797,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 13,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2314.031,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 14,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2238.09,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 15,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3904.45,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 16,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3743.946,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 17,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4062.958,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 18,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6447.058,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 19,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2436.533,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 20,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3001.082,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 21,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2725.129,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 22,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2749.309,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 23,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3089.191,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 24,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4643.492,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 25,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4044.145,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 26,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4179.613,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 27,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2108.307,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 28,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1160.588,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 29,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 892.572,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 30,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1607.968,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 31,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2066.289,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 32,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2530.804,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 33,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4309.5,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 34,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5300.451,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 35,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5731.922,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 36,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3533.912,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 37,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3701.205,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 38,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3999.597,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 39,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5276.583,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 40,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3832.572,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 41,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4599.686,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 42,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3567.169,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 43,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3565.844,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 44,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4022.658,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 45,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4727.989,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 46,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4022.747,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 47,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5114.46,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 48,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2362.087,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 49,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3749.562,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 50,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3824.139,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 51,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3856.857,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 52,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3769.946,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 53,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2710.568,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 54,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2615.88,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 55,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1393.726,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 56,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2320.685,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 57,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3675.249,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 58,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4666.957,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 59,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3565.661,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 60,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3931.116,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 61,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3337.106,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 62,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3105.971,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 63,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4095.603,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 64,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3407.835,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 65,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2758.461,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 66,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5693.05,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 67,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2423.7,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 68,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4184.853,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 69,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5974.131,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 70,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4605.763,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 71,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4001.095,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 72,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4193.482,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 73,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3836.393,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 74,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5023.522,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 75,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1069.163,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 76,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2712.613,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 77,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5610.176,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 78,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2176.052,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 79,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4593.295,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 80,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2840.846,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 81,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6394.188,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 82,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2456.011,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 83,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4521.868,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 84,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3990.909,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 85,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3606.418,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 86,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1804.865,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 87,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2302.164,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 88,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2722.866,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 89,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3104.873,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 90,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3104.432,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 91,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2998.08,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 92,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2565.237,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 93,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2552.642,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 94,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2763.711,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 95,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4205.652,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 96,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5117.636,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 97,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3515.568,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 98,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4706.519,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 99,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3554.55,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 100,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3672.987,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 101,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4807.794,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 102,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5535.099,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 103,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6017.656,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 104,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1480.926,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 105,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3282.559,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 106,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3705.053,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 107,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2287.87,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 108,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1311.869,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 109,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1982.281,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 110,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1809.401,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 111,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2338.215,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 112,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3072.603,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 113,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3175.546,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 114,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3941.382,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 115,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4469.788,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 116,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3903.899,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 117,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5010.776,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 118,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1123.13,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 119,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3441.287,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 120,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3506.848,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 121,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3920.998,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 122,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3940.172,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 123,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5460.643,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 124,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3458.813,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 125,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5192.414,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 126,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4294.174,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 127,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4658.34,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 128,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1900.62,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 129,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2423.989,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 130,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1710.104,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 131,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2408.771,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 132,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2594.918,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 133,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3266.643,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 134,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4040.382,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 135,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4767.619,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 136,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4366.065,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 137,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3342.495,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 138,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2043.239,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 139,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1103.957,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 140,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1454.469,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 141,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2194.531,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 142,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3964.899,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 143,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5385.536,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 144,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5670.262,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 145,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3380.172,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 146,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3898.943,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 147,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3305.09,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 148,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4017.356,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 149,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4056.752,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 150,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4071.321,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 151,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4840.711,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 152,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3043.467,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 153,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2423.471,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 154,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2821.428,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 155,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2980.752,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 156,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3546.747,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 157,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2862.209,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 158,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5079.919,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 159,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1884.866,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 160,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2223.493,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 161,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6054.556,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 162,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3043.809,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 163,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3026.975,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 164,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4108.342,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 165,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4114.104,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 166,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4699.087,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 167,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3030.644,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 168,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5621.316,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 169,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2583.503,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 170,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2583.477,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 171,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4963.993,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 172,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2663.589,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 173,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2672.705,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 174,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1927.826,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 175,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2259.084,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 176,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4877.917,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 177,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1976.272,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 178,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2961.18,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 179,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3026.872,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 180,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2339.044,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 181,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2418.499,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 182,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2387.755,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 183,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3069.621,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 184,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3817.648,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 185,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4699.426,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 186,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3066.613,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 187,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4418.095,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 188,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2299.367,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 189,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5013.227,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 190,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2805.406,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 191,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3166.872,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 192,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2365.303,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 193,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2216.466,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 194,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2245.857,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 195,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5119.898,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 196,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2645.435,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 197,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2304.076,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 198,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2238.163,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 199,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3204.361,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 200,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4680.752,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 201,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2676.772,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 202,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5819.121,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 203,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2764.652,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 204,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3049.927,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 205,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4033.463,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 206,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4062.097,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 207,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4075.562,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 208,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4035.641,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 209,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4042.347,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 210,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3389.123,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 211,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3375.465,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 212,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3379.227,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 213,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3357.621,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 214,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3988.352,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 215,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4021.187,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 216,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4025.708,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 217,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4058.965,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 218,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4137.427,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 219,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4167.88,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 220,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 14531.388,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 221,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 14032.662,
+      "model": "gemma3:1b",
+      "fallback": true
+    },
+    {
+      "index": 222,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2126.06,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 223,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1848.368,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 224,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1896.342,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 225,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2216.222,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 226,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2139.309,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 227,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2117.433,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 228,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 8053.268,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 229,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1357.233,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 230,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 508.905,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 231,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2383.182,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 232,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5228.451,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 233,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2622.727,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 234,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4018.873,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 235,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3745.213,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 236,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3910.626,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 237,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3242.845,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 238,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3982.38,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 239,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3991.641,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 240,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4733.326,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 241,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4217.788,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 242,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4906.108,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 243,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3447.798,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 244,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2644.615,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 245,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3128.63,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 246,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3605.329,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 247,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4914.407,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 248,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4800.828,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 249,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1414.853,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 250,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3402.576,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 251,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3934.784,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 252,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4327.415,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 253,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6044.171,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 254,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3257.707,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 255,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5701.503,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 256,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3545.813,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 257,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6468.952,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 258,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3584.874,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 259,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 6650.181,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 260,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4225.38,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 261,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4283.305,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 262,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3440.027,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 263,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3395.194,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 264,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2237.518,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 265,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 2569.849,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 266,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3592.347,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 267,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3611.278,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 268,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4310.011,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 269,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5859.136,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 270,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 7001.035,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 271,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3479.938,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 272,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4878.474,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 273,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4632.269,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 274,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5961.845,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 275,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4072.171,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 276,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4447.019,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 277,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3855.789,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 278,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3609.667,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 279,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4327.624,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 280,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4861.344,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 281,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 918.518,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 282,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3316.616,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 283,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4027.204,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 284,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4608.087,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 285,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5211.328,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 286,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 1508.812,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 287,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4754.162,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 288,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3628.313,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 289,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3485.981,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 290,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3286.07,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 291,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4777.288,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 292,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3519.524,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    },
+    {
+      "index": 293,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4622.308,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 294,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3716.501,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 295,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3406.271,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 296,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 4746.862,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 297,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5685.617,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 298,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 5686.139,
+      "model": "gemma3:1b",
+      "fallback": false
+    },
+    {
+      "index": 299,
+      "status_code": 200,
+      "success": true,
+      "latency_ms": 3484.042,
+      "model": "qwen2.5:3b",
+      "fallback": false
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+[
+  {
+    "id": "q01",
+    "question": "What validation loss did the trained Shakespeare GPT reach?",
+    "expected_answer": "The GPT with learned position embeddings reached a validation loss of 1.587.",
+    "gold_source_path": "01-small-gpt-shakespeare/README.md",
+    "gold_heading": "Results",
+    "answer_evidence": "1.587",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "README.md",
+        "gold_heading": "Project status",
+        "answer_evidence": "validation loss 1.587"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What positional information does the causal mask reveal even without position embeddings?",
+    "expected_answer": "At position 7, a token can see exactly 7 earlier tokens, so the mask shape indicates position.",
+    "gold_source_path": "01-small-gpt-shakespeare/README.md",
+    "gold_heading": "The step 04 finding",
+    "answer_evidence": "a token at position 7 can see exactly 7 tokens"
+  },
+  {
+    "id": "q03",
+    "question": "How many Banking77 messages were allocated to training, validation, and the held-out test?",
+    "expected_answer": "2,000 training, 200 validation, and 200 test messages.",
+    "gold_source_path": "02-lora-banking77/README.md",
+    "gold_heading": "Data protocol",
+    "answer_evidence": "2,000 training messages from the official training split"
+  },
+  {
+    "id": "q04",
+    "question": "Which validation measure selected the best LoRA checkpoint, and what broke ties?",
+    "expected_answer": "Validation exact-match accuracy selected the checkpoint; validation loss broke ties.",
+    "gold_source_path": "02-lora-banking77/README.md",
+    "gold_heading": "Data protocol",
+    "answer_evidence": "validation exact-match accuracy, with validation loss as a tie-breaker"
+  },
+  {
+    "id": "q05",
+    "question": "What exact-match score did the Banking77 LoRA adapter get on the test set?",
+    "expected_answer": "146 of 200 messages, or 73%.",
+    "gold_source_path": "02-lora-banking77/artifacts/results.md",
+    "gold_heading": "Test results",
+    "answer_evidence": "146/200 (73.00%)",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "README.md",
+        "gold_heading": "Project status",
+        "answer_evidence": "73% exact-match accuracy on 200 held-out messages"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "Which epoch checkpoint was selected for the Banking77 adapter?",
+    "expected_answer": "Epoch 3, checkpoint-750, selected by its 74% validation exact-match score.",
+    "gold_source_path": "02-lora-banking77/artifacts/results.md",
+    "gold_heading": "Checkpoint selection (validation only)",
+    "answer_evidence": "checkpoints\\checkpoint-750"
+  },
+  {
+    "id": "q07",
+    "question": "What was the WikiText-2 perplexity of the F16 Qwen GGUF?",
+    "expected_answer": "15.8629.",
+    "gold_source_path": "03-serving-benchmark/README.md",
+    "gold_heading": "Measured results",
+    "answer_evidence": "15.8629",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+        "gold_heading": "Size, quality, and single-stream speed",
+        "answer_evidence": "15.8629"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "At eight-way concurrency, what throughput and p99 time-to-first-token did Q4_K_M reach?",
+    "expected_answer": "85.30 output tokens/s and 325.0 ms p99 TTFT.",
+    "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+    "gold_heading": "Concurrent serving",
+    "answer_evidence": "Q4_K_M | 8 | 216.4 | 325.0 | 85.30",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "03-serving-benchmark/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "85.30 output tokens/s with 216.4 ms median TTFT and 325.0 ms p99 TTFT"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "How much KV cache did the serving benchmark calculate for eight 4,096-token slots?",
+    "expected_answer": "384 MiB total, matching the server's allocation.",
+    "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+    "gold_heading": "KV-cache calculation",
+    "answer_evidence": "48 MiB * 8 slots = 384 MiB",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "03-serving-benchmark/README.md",
+        "gold_heading": "KV-cache calculation",
+        "answer_evidence": "12,288 * 4,096 tokens * 8 slots = 402,653,184 bytes = 384 MiB"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How did enabling prompt caching change median TTFT for the 1,500-token prompt?",
+    "expected_answer": "Median TTFT fell from 5,784.8 ms without caching to 30.3 ms with caching.",
+    "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+    "gold_heading": "Prompt-cache comparison",
+    "answer_evidence": "5,784.8",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "03-serving-benchmark/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "cache-on median TTFT was 30.3 ms versus 5,784.8 ms with caching off"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "How did schema-constrained JSON prompting perform on parsing and intent accuracy?",
+    "expected_answer": "The schema setup parsed 100% of responses and reached 74% exact intent accuracy.",
+    "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+    "gold_heading": "Prompting and schema results",
+    "answer_evidence": "schema | 100.0% | 74.0%",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "04-support-desk-pipeline/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "Pydantic schema | 100% | 74% |"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "How many eligible order questions received a correct get_order tool call?",
+    "expected_answer": "All six eligible questions, 6/6 (100%).",
+    "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+    "gold_heading": "Read-only order tool",
+    "answer_evidence": "6/6 (100.0%)",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "04-support-desk-pipeline/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "called the correct order for all 6 eligible messages"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "What prompt change was recommended after the token breakdown, and how many tokens did it save?",
+    "expected_answer": "Remove the three few-shot examples; this saves 177 prompt tokens per request and improved accuracy by 4 points.",
+    "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+    "gold_heading": "Prompt token breakdown",
+    "answer_evidence": "saves 177.0 tokens per request",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "04-support-desk-pipeline/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "saves 177 prompt tokens per request"
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "How many Bitext examples were used for demonstrations and how many were held out?",
+    "expected_answer": "The 100-example sample was split into 50 demonstration and 50 held-out messages.",
+    "gold_source_path": "04-support-desk-pipeline/README.md",
+    "gold_heading": "Dataset and split",
+    "answer_evidence": "100 examples: 50 for demonstrations and 50 held out"
+  },
+  {
+    "id": "q15",
+    "question": "Which GSM8K model won under the paired sign-test decision rule, and what were the two scores?",
+    "expected_answer": "llama3.2:3b won with 132/200 (66%); qwen2.5:3b scored 98/200 (49%).",
+    "gold_source_path": "05-model-eval-report/artifacts/results.md",
+    "gold_heading": "Accuracy",
+    "answer_evidence": "132/200 (66.0%)",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "05-model-eval-report/README.md",
+        "gold_heading": "Results",
+        "answer_evidence": "132/200 (66%)"
+      },
+      {
+        "gold_source_path": "README.md",
+        "gold_heading": "Project status",
+        "answer_evidence": "paired sign test supports llama3.2 under the pre-registered rule"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "What Cohen's kappa did the Qwen2.5 7B reasoning grader receive?",
+    "expected_answer": "κ = 1.000 on 30 responses, with the caveat that the reference labels were AI-assisted.",
+    "gold_source_path": "05-model-eval-report/artifacts/results.md",
+    "gold_heading": "Reasoning grader",
+    "answer_evidence": "Cohen's κ = **1.000**",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "05-model-eval-report/README.md",
+        "gold_heading": "Engineering challenges and fixes",
+        "answer_evidence": "matched Qwen2.5 7B on all 30 reviewed cases (κ = 1.000)"
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "Which model had more answer-format failures among the 30 reviewed incorrect answers?",
+    "expected_answer": "qwen2.5:3b had 15, compared with 13 for llama3.2:3b.",
+    "gold_source_path": "05-model-eval-report/artifacts/results.md",
+    "gold_heading": "Reviewed failures",
+    "answer_evidence": "answer format | 13 | 15",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "05-model-eval-report/README.md",
+        "gold_heading": "Engineering challenges and fixes",
+        "answer_evidence": "13 llama3.2 and 15 Qwen responses"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "What data-quality mismatch was noted for the GSM8K travel-cost question?",
+    "expected_answer": "The question asks for ticket cost, but its answer key includes the supplies too.",
+    "gold_source_path": "05-model-eval-report/artifacts/results.md",
+    "gold_heading": "Protocol and limitations",
+    "answer_evidence": "one question asks for ticket cost while its answer key includes supplies"
+  },
+  {
+    "id": "q19",
+    "question": "What output throughput did Q4_K_M reach at eight concurrent requests?",
+    "expected_answer": "85.30 output tokens per second.",
+    "gold_source_path": "README.md",
+    "gold_heading": "Project status",
+    "answer_evidence": "85.30 output tokens/s",
+    "alternative_gold_chunks": [
+      {
+        "gold_source_path": "03-serving-benchmark/README.md",
+        "gold_heading": "Measured results",
+        "answer_evidence": "85.30 output tokens/s"
+      },
+      {
+        "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+        "gold_heading": "Concurrent serving",
+        "answer_evidence": "Q4_K_M | 8 | 216.4 | 325.0 | 85.30"
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "What future repository is planned for hybrid search and evaluation work?",
+    "expected_answer": "hybrid-search-evals.",
+    "gold_source_path": "README.md",
+    "gold_heading": "Where this ends up",
+    "answer_evidence": "hybrid-search-evals"
+  }
+]

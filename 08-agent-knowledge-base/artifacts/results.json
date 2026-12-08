@@ -1,0 +1,67 @@
+{
+  "topic": "Reliable, safe tool-using LLM agents",
+  "sources": {
+    "total": 18,
+    "research_and_documentation": 16,
+    "synthetic_conflict_fixtures": 2
+  },
+  "wiki_integrity": {
+    "pages": 29,
+    "indexed_pages": 28,
+    "raw_sources": 18,
+    "ingested_sources": 18,
+    "broken_links": 0,
+    "orphan_pages": 0,
+    "frontmatter_errors": 0,
+    "raw_hash_errors": 0
+  },
+  "question_evaluation": {
+    "questions": 15,
+    "answerable": 12,
+    "unanswerable": 3,
+    "before": {
+      "supported_answerable": 12,
+      "valid_citations": 13,
+      "invalid_citations": 0,
+      "correct_abstentions": 3,
+      "passed": true
+    },
+    "after": {
+      "supported_answerable": 12,
+      "valid_citations": 13,
+      "invalid_citations": 0,
+      "correct_abstentions": 3,
+      "passed": true
+    }
+  },
+  "disagreement_fixture": {
+    "metric_key": "fixture.tool-agent.fixed-100.success-rate.v1",
+    "report_a": {
+      "value": "72 successes out of 100",
+      "date": "2024-01-15",
+      "synthetic": true
+    },
+    "report_b": {
+      "value": "81 successes out of 100",
+      "date": "2024-02-15",
+      "synthetic": true
+    },
+    "both_claims_retained": true,
+    "winner_selected": false
+  },
+  "iteration": {
+    "baseline_misses": 0,
+    "miss_cause": null,
+    "change": "Added an explicit rule to preserve benchmark version, evaluated system, comparator, and scope.",
+    "interpretation": "No baseline miss existed to classify. The preventative rule was added after reviewing the risk of overgeneralizing historical benchmark figures; accuracy remained stable."
+  },
+  "subagent": {
+    "configured": true,
+    "executed": false,
+    "limitation": "The read-only Explore task launcher returned HTTP 400: requested model is not supported. The before/after answers were produced directly from the indexed concept pages and are labeled as such."
+  },
+  "acceptance": {
+    "after_threshold": "At least 10 of 12 answerable answers supported; all citations exist; all 3 uncovered questions abstain.",
+    "passed": true
+  }
+}

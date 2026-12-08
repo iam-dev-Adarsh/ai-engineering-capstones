@@ -34,6 +34,9 @@
   or use outside knowledge to answer the evaluation questions.
 - Cite wiki paths for factual answers. Each citation must support the specific
   claim, not merely mention the topic.
+- For benchmark metrics, name the benchmark/version, evaluated system,
+  comparator, and task context; never present a paper-specific figure as a
+  current or universal result.
 - If an indexed page does not support an answer, say: “The knowledge base does
   not cover this.” Do not guess or fill gaps from memory.
 - When sources conflict, report each sourced value and its date; do not collapse

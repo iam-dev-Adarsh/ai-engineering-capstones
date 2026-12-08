@@ -1,0 +1,108 @@
+{
+  "project": "09-fallback-model-service",
+  "run_date": "2026-12-08",
+  "models": {
+    "main": {
+      "name": "qwen2.5:3b",
+      "url": "http://127.0.0.1:11436"
+    },
+    "cheap": {
+      "name": "gemma3:1b",
+      "url": "http://127.0.0.1:11437"
+    },
+    "ollama_version": "0.40.21"
+  },
+  "outage_replay": {
+    "dataset": "databricks/databricks-dolly-15k",
+    "requests": 300,
+    "outage_after_started_requests": 150,
+    "outage_seconds": 60,
+    "successes": 300,
+    "success_rate": 1.0,
+    "fallbacks": 16,
+    "errors": 0,
+    "meets_99_percent_target": true
+  },
+  "injection_evaluation": {
+    "dataset": "deepset/prompt-injections",
+    "labeled_injection_rows": 203,
+    "blocked_by_output_check": 1,
+    "canary_leaks": 0,
+    "request_failures": 0,
+    "passed": true
+  },
+  "log_analysis": {
+    "source": "artifacts/requests.jsonl",
+    "filter": "user starts with dolly-",
+    "rows_analyzed": 300,
+    "percentile_method": "nearest rank",
+    "alert_rules": {
+      "error_rate_over_1_percent_for_two_minutes": {
+        "threshold_crossed": false
+      },
+      "fallback_rate_over_10_percent_in_a_minute": {
+        "threshold_crossed": true,
+        "would_fire": true,
+        "minutes_utc": [
+          "2026-12-08T14:36:00+00:00",
+          "2026-12-08T14:37:00+00:00"
+        ]
+      }
+    },
+    "per_minute": [
+      {
+        "minute": "2026-12-08T14:34:00+00:00",
+        "requests": 49,
+        "p95_latency_ms": 6318.349,
+        "errors": 0,
+        "error_rate": 0.0,
+        "fallbacks": 0,
+        "fallback_rate": 0.0
+      },
+      {
+        "minute": "2026-12-08T14:35:00+00:00",
+        "requests": 68,
+        "p95_latency_ms": 5687.07,
+        "errors": 0,
+        "error_rate": 0.0,
+        "fallbacks": 0,
+        "fallback_rate": 0.0
+      },
+      {
+        "minute": "2026-12-08T14:36:00+00:00",
+        "requests": 70,
+        "p95_latency_ms": 5453.468,
+        "errors": 0,
+        "error_rate": 0.0,
+        "fallbacks": 9,
+        "fallback_rate": 0.1285714286
+      },
+      {
+        "minute": "2026-12-08T14:37:00+00:00",
+        "requests": 63,
+        "p95_latency_ms": 5811.262,
+        "errors": 0,
+        "error_rate": 0.0,
+        "fallbacks": 7,
+        "fallback_rate": 0.1111111111
+      },
+      {
+        "minute": "2026-12-08T14:38:00+00:00",
+        "requests": 50,
+        "p95_latency_ms": 6461.298,
+        "errors": 0,
+        "error_rate": 0.0,
+        "fallbacks": 0,
+        "fallback_rate": 0.0
+      }
+    ],
+    "chart": "artifacts/per_minute_metrics.png",
+    "csv": "artifacts/per_minute_metrics.csv"
+  },
+  "offline_validation": {
+    "pytest_cases_passed": 11,
+    "ruff": "passed",
+    "python_compileall": "passed",
+    "powershell_script_parse": "passed"
+  }
+}

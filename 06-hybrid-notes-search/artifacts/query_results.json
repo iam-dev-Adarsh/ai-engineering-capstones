@@ -1,0 +1,4331 @@
+{
+  "queries": [
+    {
+      "id": "q01",
+      "question": "What validation loss did the trained Shakespeare GPT reach?",
+      "expected_answer": "The GPT with learned position embeddings reached a validation loss of 1.587.",
+      "gold_source_path": "01-small-gpt-shakespeare/README.md",
+      "gold_heading": "Results",
+      "answer_evidence": "1.587",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "README.md",
+          "gold_heading": "Project status",
+          "answer_evidence": "validation loss 1.587"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "What positional information does the causal mask reveal even without position embeddings?",
+      "expected_answer": "At position 7, a token can see exactly 7 earlier tokens, so the mask shape indicates position.",
+      "gold_source_path": "01-small-gpt-shakespeare/README.md",
+      "gold_heading": "The step 04 finding",
+      "answer_evidence": "a token at position 7 can see exactly 7 tokens"
+    },
+    {
+      "id": "q03",
+      "question": "How many Banking77 messages were allocated to training, validation, and the held-out test?",
+      "expected_answer": "2,000 training, 200 validation, and 200 test messages.",
+      "gold_source_path": "02-lora-banking77/README.md",
+      "gold_heading": "Data protocol",
+      "answer_evidence": "2,000 training messages from the official training split"
+    },
+    {
+      "id": "q04",
+      "question": "Which validation measure selected the best LoRA checkpoint, and what broke ties?",
+      "expected_answer": "Validation exact-match accuracy selected the checkpoint; validation loss broke ties.",
+      "gold_source_path": "02-lora-banking77/README.md",
+      "gold_heading": "Data protocol",
+      "answer_evidence": "validation exact-match accuracy, with validation loss as a tie-breaker"
+    },
+    {
+      "id": "q05",
+      "question": "What exact-match score did the Banking77 LoRA adapter get on the test set?",
+      "expected_answer": "146 of 200 messages, or 73%.",
+      "gold_source_path": "02-lora-banking77/artifacts/results.md",
+      "gold_heading": "Test results",
+      "answer_evidence": "146/200 (73.00%)",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "README.md",
+          "gold_heading": "Project status",
+          "answer_evidence": "73% exact-match accuracy on 200 held-out messages"
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "Which epoch checkpoint was selected for the Banking77 adapter?",
+      "expected_answer": "Epoch 3, checkpoint-750, selected by its 74% validation exact-match score.",
+      "gold_source_path": "02-lora-banking77/artifacts/results.md",
+      "gold_heading": "Checkpoint selection (validation only)",
+      "answer_evidence": "checkpoints\\checkpoint-750"
+    },
+    {
+      "id": "q07",
+      "question": "What was the WikiText-2 perplexity of the F16 Qwen GGUF?",
+      "expected_answer": "15.8629.",
+      "gold_source_path": "03-serving-benchmark/README.md",
+      "gold_heading": "Measured results",
+      "answer_evidence": "15.8629",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+          "gold_heading": "Size, quality, and single-stream speed",
+          "answer_evidence": "15.8629"
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "At eight-way concurrency, what throughput and p99 time-to-first-token did Q4_K_M reach?",
+      "expected_answer": "85.30 output tokens/s and 325.0 ms p99 TTFT.",
+      "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+      "gold_heading": "Concurrent serving",
+      "answer_evidence": "Q4_K_M | 8 | 216.4 | 325.0 | 85.30",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "03-serving-benchmark/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "85.30 output tokens/s with 216.4 ms median TTFT and 325.0 ms p99 TTFT"
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "How much KV cache did the serving benchmark calculate for eight 4,096-token slots?",
+      "expected_answer": "384 MiB total, matching the server's allocation.",
+      "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+      "gold_heading": "KV-cache calculation",
+      "answer_evidence": "48 MiB * 8 slots = 384 MiB",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "03-serving-benchmark/README.md",
+          "gold_heading": "KV-cache calculation",
+          "answer_evidence": "12,288 * 4,096 tokens * 8 slots = 402,653,184 bytes = 384 MiB"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "How did enabling prompt caching change median TTFT for the 1,500-token prompt?",
+      "expected_answer": "Median TTFT fell from 5,784.8 ms without caching to 30.3 ms with caching.",
+      "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+      "gold_heading": "Prompt-cache comparison",
+      "answer_evidence": "5,784.8",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "03-serving-benchmark/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "cache-on median TTFT was 30.3 ms versus 5,784.8 ms with caching off"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "How did schema-constrained JSON prompting perform on parsing and intent accuracy?",
+      "expected_answer": "The schema setup parsed 100% of responses and reached 74% exact intent accuracy.",
+      "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+      "gold_heading": "Prompting and schema results",
+      "answer_evidence": "schema | 100.0% | 74.0%",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "04-support-desk-pipeline/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "Pydantic schema | 100% | 74% |"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "How many eligible order questions received a correct get_order tool call?",
+      "expected_answer": "All six eligible questions, 6/6 (100%).",
+      "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+      "gold_heading": "Read-only order tool",
+      "answer_evidence": "6/6 (100.0%)",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "04-support-desk-pipeline/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "called the correct order for all 6 eligible messages"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "What prompt change was recommended after the token breakdown, and how many tokens did it save?",
+      "expected_answer": "Remove the three few-shot examples; this saves 177 prompt tokens per request and improved accuracy by 4 points.",
+      "gold_source_path": "04-support-desk-pipeline/artifacts/results.md",
+      "gold_heading": "Prompt token breakdown",
+      "answer_evidence": "saves 177.0 tokens per request",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "04-support-desk-pipeline/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "saves 177 prompt tokens per request"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "How many Bitext examples were used for demonstrations and how many were held out?",
+      "expected_answer": "The 100-example sample was split into 50 demonstration and 50 held-out messages.",
+      "gold_source_path": "04-support-desk-pipeline/README.md",
+      "gold_heading": "Dataset and split",
+      "answer_evidence": "100 examples: 50 for demonstrations and 50 held out"
+    },
+    {
+      "id": "q15",
+      "question": "Which GSM8K model won under the paired sign-test decision rule, and what were the two scores?",
+      "expected_answer": "llama3.2:3b won with 132/200 (66%); qwen2.5:3b scored 98/200 (49%).",
+      "gold_source_path": "05-model-eval-report/artifacts/results.md",
+      "gold_heading": "Accuracy",
+      "answer_evidence": "132/200 (66.0%)",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "05-model-eval-report/README.md",
+          "gold_heading": "Results",
+          "answer_evidence": "132/200 (66%)"
+        },
+        {
+          "gold_source_path": "README.md",
+          "gold_heading": "Project status",
+          "answer_evidence": "paired sign test supports llama3.2 under the pre-registered rule"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "What Cohen's kappa did the Qwen2.5 7B reasoning grader receive?",
+      "expected_answer": "κ = 1.000 on 30 responses, with the caveat that the reference labels were AI-assisted.",
+      "gold_source_path": "05-model-eval-report/artifacts/results.md",
+      "gold_heading": "Reasoning grader",
+      "answer_evidence": "Cohen's κ = **1.000**",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "05-model-eval-report/README.md",
+          "gold_heading": "Engineering challenges and fixes",
+          "answer_evidence": "matched Qwen2.5 7B on all 30 reviewed cases (κ = 1.000)"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "Which model had more answer-format failures among the 30 reviewed incorrect answers?",
+      "expected_answer": "qwen2.5:3b had 15, compared with 13 for llama3.2:3b.",
+      "gold_source_path": "05-model-eval-report/artifacts/results.md",
+      "gold_heading": "Reviewed failures",
+      "answer_evidence": "answer format | 13 | 15",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "05-model-eval-report/README.md",
+          "gold_heading": "Engineering challenges and fixes",
+          "answer_evidence": "13 llama3.2 and 15 Qwen responses"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "What data-quality mismatch was noted for the GSM8K travel-cost question?",
+      "expected_answer": "The question asks for ticket cost, but its answer key includes the supplies too.",
+      "gold_source_path": "05-model-eval-report/artifacts/results.md",
+      "gold_heading": "Protocol and limitations",
+      "answer_evidence": "one question asks for ticket cost while its answer key includes supplies"
+    },
+    {
+      "id": "q19",
+      "question": "What output throughput did Q4_K_M reach at eight concurrent requests?",
+      "expected_answer": "85.30 output tokens per second.",
+      "gold_source_path": "README.md",
+      "gold_heading": "Project status",
+      "answer_evidence": "85.30 output tokens/s",
+      "alternative_gold_chunks": [
+        {
+          "gold_source_path": "03-serving-benchmark/README.md",
+          "gold_heading": "Measured results",
+          "answer_evidence": "85.30 output tokens/s"
+        },
+        {
+          "gold_source_path": "03-serving-benchmark/artifacts/results.md",
+          "gold_heading": "Concurrent serving",
+          "answer_evidence": "Q4_K_M | 8 | 216.4 | 325.0 | 85.30"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "What future repository is planned for hybrid search and evaluation work?",
+      "expected_answer": "hybrid-search-evals.",
+      "gold_source_path": "README.md",
+      "gold_heading": "Where this ends up",
+      "answer_evidence": "hybrid-search-evals"
+    }
+  ],
+  "before": {
+    "keyword": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 0.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "dad9ae439583fcb9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / How to run"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "4047543f75181708",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / How this repo runs"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "4188df1cbb2567b8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Environment and setup"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "80f68f2076601db8",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Outputs"
+          },
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 0.0,
+        "retrieved": [
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4739ce1a38c61ab7",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / AI assistance"
+          },
+          {
+            "chunk_id": "b19cb757ff62cf90",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / AI assistance"
+          },
+          {
+            "chunk_id": "e7ecd034546ecc3b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / AI assistance"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "ed7fb89e9ba5af3c",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          }
+        ]
+      }
+    },
+    "embedding": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "c3c1b305bdf58e4f",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "543fb4cbc2e0f620",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 0.0,
+        "retrieved": [
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "8e1e4c83793a2e59",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Size, quality, and single-stream speed"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "0936ac6c66fafe8d",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompting and schema results"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4047543f75181708",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / How this repo runs"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "62f53d19e5b30da0",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "0bc145d681f3b54c",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Outputs"
+          },
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "80f68f2076601db8",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Outputs"
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "dad9ae439583fcb9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / How to run"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "543fb4cbc2e0f620",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "8e1e4c83793a2e59",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Size, quality, and single-stream speed"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "0936ac6c66fafe8d",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompting and schema results"
+          },
+          {
+            "chunk_id": "80f68f2076601db8",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Outputs"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4047543f75181708",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / How this repo runs"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "ed7fb89e9ba5af3c",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      }
+    }
+  },
+  "after": {
+    "keyword": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "dad9ae439583fcb9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / How to run"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "4188df1cbb2567b8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Environment and setup"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "0936ac6c66fafe8d",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompting and schema results"
+          },
+          {
+            "chunk_id": "80f68f2076601db8",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Outputs"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 0.0,
+        "retrieved": [
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4739ce1a38c61ab7",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / AI assistance"
+          },
+          {
+            "chunk_id": "b19cb757ff62cf90",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / AI assistance"
+          },
+          {
+            "chunk_id": "e7ecd034546ecc3b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / AI assistance"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "ed7fb89e9ba5af3c",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "74721a5356dc5026",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Reproduce the evaluation"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "e0d12fe59254a8ee",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "d71200a54046484e",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / General-question spot check"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          }
+        ]
+      }
+    },
+    "embedding": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "dad9ae439583fcb9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / How to run"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "c3c1b305bdf58e4f",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "8e1e4c83793a2e59",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Size, quality, and single-stream speed"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0936ac6c66fafe8d",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompting and schema results"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4047543f75181708",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / How this repo runs"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "62f53d19e5b30da0",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "4739ce1a38c61ab7",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / AI assistance"
+          },
+          {
+            "chunk_id": "0bc145d681f3b54c",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Outputs"
+          }
+        ]
+      }
+    },
+    "hybrid": {
+      "q01": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "4ef75694d08037eb"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "dad9ae439583fcb9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / How to run"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          }
+        ]
+      },
+      "q02": {
+        "gold_chunk_ids": [
+          "c5cf45d7e1b47b71"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "c5cf45d7e1b47b71",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / The step 04 finding"
+          },
+          {
+            "chunk_id": "0a4ebcecedb10599",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / A bug worth documenting"
+          },
+          {
+            "chunk_id": "353c2a920786406f",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What's here"
+          },
+          {
+            "chunk_id": "4ef75694d08037eb",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / Results"
+          },
+          {
+            "chunk_id": "e4b2c22c2c4c73c9",
+            "source_path": "01-small-gpt-shakespeare/README.md",
+            "heading": "01 — A small GPT on Shakespeare / What the brief asked"
+          }
+        ]
+      },
+      "q03": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          }
+        ]
+      },
+      "q04": {
+        "gold_chunk_ids": [
+          "0ba99e4baf3984af"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q05": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "7a5783e90a9b24c4"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "7a5783e90a9b24c4",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Test results"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          }
+        ]
+      },
+      "q06": {
+        "gold_chunk_ids": [
+          "c0703992ad721a05"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0ba99e4baf3984af",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Data protocol"
+          },
+          {
+            "chunk_id": "393d2d1a651694e2",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Outputs"
+          },
+          {
+            "chunk_id": "c0703992ad721a05",
+            "source_path": "02-lora-banking77/artifacts/results.md",
+            "heading": "Banking77 LoRA experiment / Checkpoint selection (validation only)"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          }
+        ]
+      },
+      "q07": {
+        "gold_chunk_ids": [
+          "8e1e4c83793a2e59",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "436c8801d02f2ef1",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "8e1e4c83793a2e59",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Size, quality, and single-stream speed"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q08": {
+        "gold_chunk_ids": [
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          }
+        ]
+      },
+      "q09": {
+        "gold_chunk_ids": [
+          "0f5e8261f63fd1f9",
+          "ac19cf7bc7ea22c1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ac19cf7bc7ea22c1",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / KV-cache calculation"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "1c9571730556c727",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Run configuration"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          }
+        ]
+      },
+      "q10": {
+        "gold_chunk_ids": [
+          "97e7afba7da82043",
+          "cf86a270553830d8"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "97e7afba7da82043",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Prompt-cache comparison"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "33290041eef9be6c",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Project status"
+          },
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          }
+        ]
+      },
+      "q11": {
+        "gold_chunk_ids": [
+          "0936ac6c66fafe8d",
+          "2b3aa8530097cc5c"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "0936ac6c66fafe8d",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompting and schema results"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "80f68f2076601db8",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Outputs"
+          }
+        ]
+      },
+      "q12": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "8f7b9148a0d17aa1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8f7b9148a0d17aa1",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Read-only order tool"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          },
+          {
+            "chunk_id": "8430701defd619d6",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "710055242f1ebe81",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline"
+          },
+          {
+            "chunk_id": "36ad4e0c86be71e3",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Run and validate"
+          }
+        ]
+      },
+      "q13": {
+        "gold_chunk_ids": [
+          "2b3aa8530097cc5c",
+          "ecb62ecfa18347ed"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "ecb62ecfa18347ed",
+            "source_path": "04-support-desk-pipeline/artifacts/results.md",
+            "heading": "Support desk pipeline results / Prompt token breakdown"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "f5c88bc6b7bbd431",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "2b3aa8530097cc5c",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Measured results"
+          }
+        ]
+      },
+      "q14": {
+        "gold_chunk_ids": [
+          "cc7f0f0622e84563"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          },
+          {
+            "chunk_id": "822957fc3d58079b",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Terminal 2: download the pinned model tag / Dataset attribution"
+          },
+          {
+            "chunk_id": "4047543f75181708",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / How this repo runs"
+          },
+          {
+            "chunk_id": "bb4182f6e8b46f07",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier / Run order"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          }
+        ]
+      },
+      "q15": {
+        "gold_chunk_ids": [
+          "1f21e137ad3e6f89",
+          "33290041eef9be6c",
+          "8d6723c61c4fc1f1"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "ed7fb89e9ba5af3c",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q16": {
+        "gold_chunk_ids": [
+          "67b6a5d803d4b054",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "67b6a5d803d4b054",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reasoning grader"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          },
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "8d6723c61c4fc1f1",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Results"
+          },
+          {
+            "chunk_id": "3bd2c3f45b7249a4",
+            "source_path": "02-lora-banking77/README.md",
+            "heading": "Banking77 LoRA intent classifier"
+          }
+        ]
+      },
+      "q17": {
+        "gold_chunk_ids": [
+          "d1d9f6c13115cb6d",
+          "f43e2a8144bfc84d"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "d1d9f6c13115cb6d",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Reviewed failures"
+          },
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q18": {
+        "gold_chunk_ids": [
+          "94c52848f9460529"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "94c52848f9460529",
+            "source_path": "05-model-eval-report/artifacts/results.md",
+            "heading": "GSM8K local-model evaluation / Protocol and limitations"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "b1b212a5095de31d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Pre-registered evaluation plan"
+          },
+          {
+            "chunk_id": "54ddc63c74434d69",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Dataset attribution"
+          },
+          {
+            "chunk_id": "d18584fd553c79c0",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation"
+          }
+        ]
+      },
+      "q19": {
+        "gold_chunk_ids": [
+          "33290041eef9be6c",
+          "cf86a270553830d8",
+          "efbe8e464ac069fe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "efbe8e464ac069fe",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Concurrent serving"
+          },
+          {
+            "chunk_id": "cf86a270553830d8",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Measured results"
+          },
+          {
+            "chunk_id": "5117996d7c4a0f25",
+            "source_path": "03-serving-benchmark/artifacts/results.md",
+            "heading": "Serving benchmark results / Takeaways and caveats"
+          },
+          {
+            "chunk_id": "6f9ff705c18d68a6",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / Reproduce the measurements"
+          },
+          {
+            "chunk_id": "0f5e8261f63fd1f9",
+            "source_path": "03-serving-benchmark/README.md",
+            "heading": "Local model serving benchmark / KV-cache calculation"
+          }
+        ]
+      },
+      "q20": {
+        "gold_chunk_ids": [
+          "324de01013e7adbe"
+        ],
+        "recall_at_5": 1.0,
+        "retrieved": [
+          {
+            "chunk_id": "324de01013e7adbe",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones / Where this ends up"
+          },
+          {
+            "chunk_id": "599dfd127e484e29",
+            "source_path": "README.md",
+            "heading": "ai-engineering-capstones"
+          },
+          {
+            "chunk_id": "f43e2a8144bfc84d",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / Engineering challenges and fixes"
+          },
+          {
+            "chunk_id": "4739ce1a38c61ab7",
+            "source_path": "05-model-eval-report/README.md",
+            "heading": "GSM8K local-model evaluation / AI assistance"
+          },
+          {
+            "chunk_id": "cc7f0f0622e84563",
+            "source_path": "04-support-desk-pipeline/README.md",
+            "heading": "Local support desk pipeline / Dataset and split"
+          }
+        ]
+      }
+    }
+  }
+}

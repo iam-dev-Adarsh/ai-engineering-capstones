@@ -1,0 +1,94 @@
+{
+  "dataset": "openai/gsm8k",
+  "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+  "sample_n": 200,
+  "sample_seed": 417,
+  "sample_sha256": "07df78e416bce02e9a296e1b75c5cb263fa8073d37df5f033f692cc67a1424ed",
+  "decision_rule": "higher accuracy wins only if the two-sided paired sign test on discordant outcomes has p < 0.05; otherwise no clear winner",
+  "decision": "llama3.2:3b wins under the pre-registered rule",
+  "models": [
+    {
+      "model": "llama3.2:3b",
+      "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "model_size_bytes": 2019393189,
+      "model_parameter_size": "3.2B",
+      "model_quantization": "Q4_K_M",
+      "n": 200,
+      "correct": 132,
+      "accuracy": 0.66,
+      "accuracy_ci_95": [
+        0.595,
+        0.725
+      ],
+      "mean_prompt_tokens": 130.17,
+      "mean_completion_tokens": 145.9,
+      "failure_reviewed": 30,
+      "failure_categories": {
+        "answer_format": 13,
+        "arithmetic_slip": 1,
+        "invalid_strategy_or_logic": 5,
+        "misread_or_omitted_information": 9,
+        "other": 1,
+        "unsupported_or_incomplete_reasoning": 1
+      }
+    },
+    {
+      "model": "qwen2.5:3b",
+      "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "model_size_bytes": 1929912432,
+      "model_parameter_size": "3.1B",
+      "model_quantization": "Q4_K_M",
+      "n": 200,
+      "correct": 98,
+      "accuracy": 0.49,
+      "accuracy_ci_95": [
+        0.42,
+        0.56
+      ],
+      "mean_prompt_tokens": 120.48,
+      "mean_completion_tokens": 111.83,
+      "failure_reviewed": 30,
+      "failure_categories": {
+        "answer_format": 15,
+        "arithmetic_slip": 2,
+        "invalid_strategy_or_logic": 3,
+        "misread_or_omitted_information": 6,
+        "other": 3,
+        "unsupported_or_incomplete_reasoning": 1
+      }
+    }
+  ],
+  "paired_sign_test": {
+    "left_only_correct": 59,
+    "right_only_correct": 25,
+    "discordant_questions": 84,
+    "p_value": 0.00026645108697203506
+  },
+  "grader_agreement": {
+    "model": "qwen2.5:7b",
+    "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "n": 30,
+    "kappa": 1.0,
+    "agreement": 1.0,
+    "manual_label_source": "assistant review"
+  },
+  "bootstrap": {
+    "method": "percentile",
+    "resamples": 10000,
+    "seed": 417,
+    "confidence": 0.95
+  },
+  "manual_review": {
+    "failure_categories": [
+      "answer_format",
+      "arithmetic_slip",
+      "invalid_strategy_or_logic",
+      "misread_or_omitted_information",
+      "other",
+      "unsupported_or_incomplete_reasoning"
+    ],
+    "failure_sample_per_model": 30,
+    "grader_sample": 30,
+    "manual_label_source": "assistant review"
+  }
+}

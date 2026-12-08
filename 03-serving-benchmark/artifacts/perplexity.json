@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fp16",
+    "model_file": "qwen2.5-0.5b-instruct-fp16.gguf",
+    "model_size_bytes": 1266425696,
+    "perplexity": 15.8629,
+    "context_size": 512,
+    "threads": 8,
+    "dataset": "Salesforce/wikitext:wikitext-2-raw-v1:test",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_rows": 4358,
+    "llama_cpp_build": "b13065 (5bc3f57a4)"
+  },
+  {
+    "name": "q8_0",
+    "model_file": "qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_size_bytes": 675710816,
+    "perplexity": 15.9511,
+    "context_size": 512,
+    "threads": 8,
+    "dataset": "Salesforce/wikitext:wikitext-2-raw-v1:test",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_rows": 4358,
+    "llama_cpp_build": "b13065 (5bc3f57a4)"
+  },
+  {
+    "name": "q4_k_m",
+    "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_size_bytes": 491400032,
+    "perplexity": 16.5561,
+    "context_size": 512,
+    "threads": 8,
+    "dataset": "Salesforce/wikitext:wikitext-2-raw-v1:test",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "dataset_rows": 4358,
+    "llama_cpp_build": "b13065 (5bc3f57a4)"
+  }
+]

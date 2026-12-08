@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "How many artists are in the music store database?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Artist",
+    "expected_answer": "275"
+  },
+  {
+    "id": "q02",
+    "question": "How many albums are in the catalog?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Album",
+    "expected_answer": "347"
+  },
+  {
+    "id": "q03",
+    "question": "How many tracks are in the catalog?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Track",
+    "expected_answer": "3503"
+  },
+  {
+    "id": "q04",
+    "question": "How many customers are in the database?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Customer",
+    "expected_answer": "59"
+  },
+  {
+    "id": "q05",
+    "question": "How many invoices are recorded?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Invoice",
+    "expected_answer": "412"
+  },
+  {
+    "id": "q06",
+    "question": "How many track units have been sold across all invoice lines?",
+    "expected_sql": "SELECT SUM(Quantity) AS answer FROM InvoiceLine",
+    "expected_answer": "2240"
+  },
+  {
+    "id": "q07",
+    "question": "What is the total revenue across all invoices, rounded to two decimals?",
+    "expected_sql": "SELECT ROUND(SUM(Total), 2) AS answer FROM Invoice",
+    "expected_answer": "2328.60"
+  },
+  {
+    "id": "q08",
+    "question": "What is the highest unit price of any track?",
+    "expected_sql": "SELECT MAX(UnitPrice) AS answer FROM Track",
+    "expected_answer": "1.99"
+  },
+  {
+    "id": "q09",
+    "question": "What is the title of the longest track?",
+    "expected_sql": "SELECT Name AS answer FROM Track ORDER BY Milliseconds DESC, TrackId LIMIT 1",
+    "expected_answer": "Occupation / Precipice"
+  },
+  {
+    "id": "q10",
+    "question": "Which genre has the most tracks in the catalog?",
+    "expected_sql": "SELECT g.Name AS answer FROM Genre g JOIN Track t ON t.GenreId = g.GenreId GROUP BY g.GenreId ORDER BY COUNT(*) DESC, g.GenreId LIMIT 1",
+    "expected_answer": "Rock"
+  },
+  {
+    "id": "q11",
+    "question": "Which country has the most customers?",
+    "expected_sql": "SELECT Country AS answer FROM Customer GROUP BY Country ORDER BY COUNT(*) DESC, Country LIMIT 1",
+    "expected_answer": "USA"
+  },
+  {
+    "id": "q12",
+    "question": "Which support representative is assigned the most customers?",
+    "expected_sql": "SELECT e.FirstName || ' ' || e.LastName AS answer FROM Employee e JOIN Customer c ON c.SupportRepId = e.EmployeeId GROUP BY e.EmployeeId ORDER BY COUNT(*) DESC, e.EmployeeId LIMIT 1",
+    "expected_answer": "Jane Peacock"
+  },
+  {
+    "id": "q13",
+    "question": "What is the average invoice total, rounded to two decimals?",
+    "expected_sql": "SELECT ROUND(AVG(Total), 2) AS answer FROM Invoice",
+    "expected_answer": "5.65"
+  },
+  {
+    "id": "q14",
+    "question": "What was the total invoice revenue in 2013, rounded to two decimals?",
+    "expected_sql": "SELECT ROUND(SUM(Total), 2) AS answer FROM Invoice WHERE strftime('%Y', InvoiceDate) = '2013'",
+    "expected_answer": "450.58"
+  },
+  {
+    "id": "q15",
+    "question": "Which artist has the most tracks in the catalog?",
+    "expected_sql": "SELECT ar.Name AS answer FROM Artist ar JOIN Album al ON al.ArtistId = ar.ArtistId JOIN Track t ON t.AlbumId = al.AlbumId GROUP BY ar.ArtistId ORDER BY COUNT(*) DESC, ar.ArtistId LIMIT 1",
+    "expected_answer": "Iron Maiden"
+  },
+  {
+    "id": "q16",
+    "question": "Which media type is used by the most tracks?",
+    "expected_sql": "SELECT m.Name AS answer FROM MediaType m JOIN Track t ON t.MediaTypeId = m.MediaTypeId GROUP BY m.MediaTypeId ORDER BY COUNT(*) DESC, m.MediaTypeId LIMIT 1",
+    "expected_answer": "MPEG audio file"
+  },
+  {
+    "id": "q17",
+    "question": "How many playlists are in the database?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Playlist",
+    "expected_answer": "18"
+  },
+  {
+    "id": "q18",
+    "question": "Which album has the most tracks?",
+    "expected_sql": "SELECT al.Title AS answer FROM Album al JOIN Track t ON t.AlbumId = al.AlbumId GROUP BY al.AlbumId ORDER BY COUNT(*) DESC, al.AlbumId LIMIT 1",
+    "expected_answer": "Greatest Hits"
+  },
+  {
+    "id": "q19",
+    "question": "How many different countries appear on customer invoices?",
+    "expected_sql": "SELECT COUNT(DISTINCT BillingCountry) AS answer FROM Invoice",
+    "expected_answer": "24"
+  },
+  {
+    "id": "q20",
+    "question": "How many catalog tracks are by AC/DC?",
+    "expected_sql": "SELECT COUNT(*) AS answer FROM Artist ar JOIN Album al ON al.ArtistId = ar.ArtistId JOIN Track t ON t.AlbumId = al.AlbumId WHERE ar.Name = 'AC/DC'",
+    "expected_answer": "18"
+  }
+]

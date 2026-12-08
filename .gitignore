@@ -222,3 +222,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Banking77 data and intermediate training checkpoints
+/02-lora-banking77/data/
+/02-lora-banking77/artifacts/checkpoints/
+/03-serving-benchmark/.tools/
+/03-serving-benchmark/data/
+/03-serving-benchmark/models/
+/04-support-desk-pipeline/.venv/
+/04-support-desk-pipeline/.tools/
+/04-support-desk-pipeline/data/
+/04-support-desk-pipeline/__pycache__/
+/04-support-desk-pipeline/tests/__pycache__/
+/04-support-desk-pipeline/artifacts/evaluation_records.jsonl
+/05-model-eval-report/.venv/
+/05-model-eval-report/.tools/
+/05-model-eval-report/data/
+/07-bounded-db-agent/.venv/
+/07-bounded-db-agent/data/
+/07-bounded-db-agent/traces/

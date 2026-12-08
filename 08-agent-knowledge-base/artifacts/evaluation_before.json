@@ -1,0 +1,12 @@
+{
+  "phase": "before",
+  "questions": 15,
+  "answerable": 12,
+  "supported_answerable": 12,
+  "unanswerable": 3,
+  "correct_abstentions": 3,
+  "citations": 13,
+  "invalid_citations": [],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,297 @@
+{
+  "dataset": {
+    "source": "https://github.com/lerocha/chinook-database/releases/download/v1.4.5/Chinook_Sqlite.sqlite",
+    "database_sha256": "bdf635be69850bd3be09c9a2dbeef7ddfb80036bd3ef3381383cd03b61e4a61a",
+    "questions_sha256": "ca51901cee26f25cace098ddd8cd3f35529b0461c93efed9a9d651779253d91e"
+  },
+  "method": {
+    "repeats_per_question": 5,
+    "step_limit": 10,
+    "generated_token_budget": 1024,
+    "pass3_definition": "Mean across questions of (observed successes / 5) cubed.",
+    "success_rule": "Completed with final_answer.answer_value matching the SQL gold value after numeric or case-insensitive text normalization.",
+    "fix": "Baseline traces repeatedly showed plain assistant prose after a successful SQL result, followed by another SQL call. The fixed prompt requires an immediate final_answer tool call and demonstrates copying the scalar value; the loop's no-tool reminder reinforces it."
+  },
+  "before": {
+    "runs": 100,
+    "questions": 20,
+    "successes": 35,
+    "run_success_rate": 0.35,
+    "pass3": 0.326,
+    "average_steps": 7.88,
+    "average_tokens": 7664.65,
+    "max_steps": 10,
+    "runs_over_step_limit": 0,
+    "failure_categories": {
+      "plain_text_instead_of_final_answer": 55,
+      "step_limit_exceeded": 5,
+      "incorrect_sql_result": 5
+    },
+    "per_question": {
+      "q01": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 7872.0
+      },
+      "q02": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 8149.8
+      },
+      "q03": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 10028.0
+      },
+      "q04": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 10609.6
+      },
+      "q05": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 7732.2
+      },
+      "q06": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 7629.6
+      },
+      "q07": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.8,
+        "average_tokens": 2646.4
+      },
+      "q08": {
+        "successes": 4,
+        "runs": 5,
+        "average_steps": 8.4,
+        "average_tokens": 8119.6
+      },
+      "q09": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 10887.4
+      },
+      "q10": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 11567.6
+      },
+      "q11": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 6.2,
+        "average_tokens": 5758.6
+      },
+      "q12": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 14692.2
+      },
+      "q13": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 5.4,
+        "average_tokens": 4411.6
+      },
+      "q14": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.0,
+        "average_tokens": 1696.0
+      },
+      "q15": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 11722.4
+      },
+      "q16": {
+        "successes": 1,
+        "runs": 5,
+        "average_steps": 9.8,
+        "average_tokens": 11043.0
+      },
+      "q17": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 2386.0
+      },
+      "q18": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 11728.0
+      },
+      "q19": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.0,
+        "average_tokens": 1637.0
+      },
+      "q20": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 2976.0
+      }
+    },
+    "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "model": "qwen2.5:7b",
+    "prompt_sha256": "ecd52818468cb94cb290a20f505429a40bb86c69b0cb5ffc58df8605ac8c5fd8"
+  },
+  "after": {
+    "runs": 100,
+    "questions": 20,
+    "successes": 65,
+    "run_success_rate": 0.65,
+    "pass3": 0.626,
+    "average_steps": 6.33,
+    "average_tokens": 5946.53,
+    "max_steps": 10,
+    "runs_over_step_limit": 0,
+    "failure_categories": {
+      "step_limit_exceeded": 20,
+      "plain_text_instead_of_final_answer": 9,
+      "tool_error": 6
+    },
+    "per_question": {
+      "q01": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 2693.0
+      },
+      "q02": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 2779.0
+      },
+      "q03": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 3210.0
+      },
+      "q04": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 3378.0
+      },
+      "q05": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.2,
+        "average_tokens": 1951.4
+      },
+      "q06": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 8350.0
+      },
+      "q07": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 5.0,
+        "average_tokens": 3470.6
+      },
+      "q08": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 8010.0
+      },
+      "q09": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 8414.0
+      },
+      "q10": {
+        "successes": 4,
+        "runs": 5,
+        "average_steps": 8.4,
+        "average_tokens": 9480.2
+      },
+      "q11": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 3413.0
+      },
+      "q12": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 5.0,
+        "average_tokens": 5626.0
+      },
+      "q13": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 5.0,
+        "average_tokens": 3448.0
+      },
+      "q14": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 4.0,
+        "average_tokens": 2864.0
+      },
+      "q15": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 12641.8
+      },
+      "q16": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 11167.0
+      },
+      "q17": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.0,
+        "average_tokens": 1839.0
+      },
+      "q18": {
+        "successes": 0,
+        "runs": 5,
+        "average_steps": 10.0,
+        "average_tokens": 11909.0
+      },
+      "q19": {
+        "successes": 5,
+        "runs": 5,
+        "average_steps": 3.8,
+        "average_tokens": 2898.8
+      },
+      "q20": {
+        "successes": 1,
+        "runs": 5,
+        "average_steps": 9.2,
+        "average_tokens": 11387.8
+      }
+    },
+    "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "model": "qwen2.5:7b",
+    "prompt_sha256": "3dd2bba59b7acfdf0d2b79c9e45cf43cfddcc0e4712be6e3e7e22ea5861986b6"
+  }
+}

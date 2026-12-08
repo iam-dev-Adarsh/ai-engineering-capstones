@@ -1,0 +1,98 @@
+{
+  "evaluation_method": "Direct evidence-bound review after metric-scope rule; standalone task subagent unavailable",
+  "answers": [
+    {
+      "id": "q01",
+      "answer": "A workflow follows predefined code paths; an agent dynamically directs its process and tool use.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-architecture.md"]
+    },
+    {
+      "id": "q02",
+      "answer": "ReAct interleaves reasoning traces and task actions. Observations from external sources can inform plan updates and exception handling.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-loops.md"]
+    },
+    {
+      "id": "q03",
+      "answer": "A tool call is a request from the model. The application executes the function, returns its output to the model, and the interaction can continue to a final response.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/tool-calling.md"]
+    },
+    {
+      "id": "q04",
+      "answer": "Toolformer trains a model to choose which API to call, when to call it, what arguments to pass, and how to use the result.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/tool-calling.md"]
+    },
+    {
+      "id": "q05",
+      "answer": "The Gorilla paper reports that retrieval helps adapt to API documentation changes and reduces API-usage hallucinations in its evaluated setting.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/tool-calling.md"]
+    },
+    {
+      "id": "q06",
+      "answer": "ToolBench reports 16,464 RESTful APIs across 49 categories.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-evaluation.md"]
+    },
+    {
+      "id": "q07",
+      "answer": "AgentBench has eight environments. Its paper identifies weak long-term reasoning, decision-making, and instruction following as common obstacles.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-evaluation.md"]
+    },
+    {
+      "id": "q08",
+      "answer": "WebArena covers e-commerce, online forums, collaborative software development, and content management. In the paper's evaluated setup, its best GPT-4-based agent scored 14.41% end-to-end success versus 78.24% for humans; these are paper-specific results, not current-model claims.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-evaluation.md"]
+    },
+    {
+      "id": "q09",
+      "answer": "SWE-bench contains 2,294 problems from real GitHub issues and pull requests across 12 Python repositories. A model receives a codebase and issue description and is asked to edit the codebase to address the issue.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-evaluation.md"]
+    },
+    {
+      "id": "q10",
+      "answer": "Tau-bench simulates user-agent conversations with domain-specific tools and policies, then compares the final database state with an annotated goal. Its pass^k metric assesses consistency over repeated trials.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/agent-evaluation.md"]
+    },
+    {
+      "id": "q11",
+      "answer": "AgentDojo evaluates prompt injection in tool-using agents that process untrusted external data. The paper reports 97 realistic tasks and 629 security test cases.",
+      "coverage": "answered",
+      "citations": [
+        "wiki/concepts/prompt-injection.md",
+        "wiki/concepts/agent-evaluation.md"
+      ]
+    },
+    {
+      "id": "q12",
+      "answer": "Synthetic report A says 72 successes out of 100; synthetic report B says 81 out of 100. Both records are explicitly fictional fixtures, and the knowledge base establishes no winner or consensus.",
+      "coverage": "answered",
+      "citations": ["wiki/concepts/disputed-metrics.md"]
+    },
+    {
+      "id": "q13",
+      "answer": "The knowledge base does not cover this.",
+      "coverage": "not_covered",
+      "citations": []
+    },
+    {
+      "id": "q14",
+      "answer": "The knowledge base does not cover this.",
+      "coverage": "not_covered",
+      "citations": []
+    },
+    {
+      "id": "q15",
+      "answer": "The knowledge base does not cover this.",
+      "coverage": "not_covered",
+      "citations": []
+    }
+  ]
+}

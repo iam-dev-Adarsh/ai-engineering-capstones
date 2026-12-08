@@ -65,6 +65,22 @@ input, including the system prompt and any demonstrations. Exact-match scoring
 strips only leading and trailing whitespace; label spelling and capitalization
 must otherwise match exactly.
 
+## Engineering challenges and fixes
+
+- **Limited GPU memory:** The RTX 3050 Ti has 4 GB of VRAM. Training uses
+  micro-batches of one, gradient accumulation, and activation checkpointing.
+  An FP16 smoke run produced non-finite gradients; BF16 produced finite values,
+  so training selects BF16 when supported and retains FP16 as the fallback.
+- **Windows kernel compatibility:** Transformers' automatic kernel loading
+  attempted to use Liger, which required unavailable Triton support. Disabling
+  automatic kernel loading kept training on the standard supported path.
+- **Assistant-only loss masking:** The Qwen chat template has no generation
+  markers for assistant-only masking. Training therefore uses conversational
+  prompt/completion examples with `completion_only_loss=True`.
+- **Sequence truncation:** Prepared examples reached 614 tokens, beyond the
+  initial 512-token assumption. The training limit was set to 640 so those
+  examples and their target labels are retained.
+
 ## Outputs
 
 Generated artifacts are saved under `artifacts/`:

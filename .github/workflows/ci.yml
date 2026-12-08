@@ -14,6 +14,9 @@ jobs:
           python-version: "3.12"
       # cpu torch is plenty: every test runs in seconds on tiny tensors
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install pytest ruff
+        - run: pip install -r 02-lora-banking77/requirements.txt
+        - run: pip install ruff
       - run: ruff check .
       - run: pytest 01-small-gpt-shakespeare -q
+        - run: pytest tests -q
+          working-directory: 02-lora-banking77

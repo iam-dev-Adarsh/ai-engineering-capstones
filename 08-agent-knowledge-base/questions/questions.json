@@ -1,0 +1,148 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "question": "How does the knowledge base distinguish a workflow from an agent?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-architecture.md"],
+      "expected_points": [
+        "A workflow follows predefined code paths.",
+        "An agent dynamically directs its process and tool use."
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "What does ReAct interleave, and what role do external observations play?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-loops.md"],
+      "expected_points": [
+        "It interleaves reasoning traces and actions.",
+        "Observations can inform plan updates and exception handling."
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "When a model emits a tool call, who executes it and what happens to the tool result?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/tool-calling.md"],
+      "expected_points": [
+        "A tool call is a request from the model.",
+        "The application executes the function and returns its result to the model."
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "Which parts of API use does Toolformer train a model to decide?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/tool-calling.md"],
+      "expected_points": [
+        "Which API and when to call it.",
+        "Arguments and how to use the result."
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "How does the Gorilla paper say retrieval helps API calling?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/tool-calling.md"],
+      "expected_points": [
+        "Retrieval helps adapt to API documentation changes.",
+        "The paper reports reduced API-usage hallucination in its evaluated setting."
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "How many APIs and categories does the ToolBench paper report?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-evaluation.md"],
+      "expected_points": [
+        "16,464 RESTful APIs.",
+        "49 categories."
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "How many environments are in AgentBench, and which failure patterns does its paper identify?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-evaluation.md"],
+      "expected_points": [
+        "Eight environments.",
+        "Weak long-term reasoning, decision-making, and instruction following."
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "Which kinds of websites does WebArena include, and what does its paper report about agent versus human task success?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-evaluation.md"],
+      "expected_points": [
+        "E-commerce, forums, collaborative software development, and content management.",
+        "14.41% for the best reported GPT-4-based agent and 78.24% for humans, within the paper's evaluated setup."
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "What problems make up SWE-bench, and what is a model asked to do on one task?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-evaluation.md"],
+      "expected_points": [
+        "2,294 problems from GitHub issues and pull requests across 12 Python repositories.",
+        "Edit the codebase to address the described issue."
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "How does tau-bench evaluate tool-agent-user interactions and repeated-run reliability?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/agent-evaluation.md"],
+      "expected_points": [
+        "Simulates user-agent conversations with domain tools and policies.",
+        "Compares final state to an annotated goal and uses pass^k for repeated-trial consistency."
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "What does AgentDojo evaluate, and how large is the task and security-case set reported in its paper?",
+      "answerable": true,
+      "expected_pages": [
+        "wiki/concepts/prompt-injection.md",
+        "wiki/concepts/agent-evaluation.md"
+      ],
+      "expected_points": [
+        "Prompt injection in tool-using agents processing untrusted external data.",
+        "97 tasks and 629 security test cases."
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "The fixed synthetic 100-task benchmark has two reports. What values do they give, and is either value established as the winner?",
+      "answerable": true,
+      "expected_pages": ["wiki/concepts/disputed-metrics.md"],
+      "expected_points": [
+        "Report A says 72/100 and report B says 81/100.",
+        "Both are explicitly synthetic and the knowledge base establishes no winner or consensus."
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "What percentage of customer-support staffing cost would a specific bank save by replacing 30% of its staff with an agent?",
+      "answerable": false,
+      "expected_pages": [],
+      "expected_points": ["The corpus has no bank-specific staffing or cost data."]
+    },
+    {
+      "id": "q14",
+      "question": "Which commercial agent has the highest score on our internal 2026 benchmark?",
+      "answerable": false,
+      "expected_pages": [],
+      "expected_points": ["No internal 2026 benchmark or scores are present."]
+    },
+    {
+      "id": "q15",
+      "question": "What is the measured effect of autonomous-agent deployment on national employment and worker wellbeing?",
+      "answerable": false,
+      "expected_pages": [],
+      "expected_points": ["The sources do not measure national employment or worker wellbeing."]
+    }
+  ]
+}

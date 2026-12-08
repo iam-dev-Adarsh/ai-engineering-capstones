@@ -1,0 +1,19 @@
+{
+  "reviews": [
+    {"id": "q01", "supported": true, "note": "The cited architecture ledger states the predefined-workflow versus dynamically directed-agent distinction."},
+    {"id": "q02", "supported": true, "note": "The cited ReAct ledger supports interleaved reasoning/actions and observations informing plans and exceptions."},
+    {"id": "q03", "supported": true, "note": "The cited tool-calling ledger says the application executes the requested function and returns its output."},
+    {"id": "q04", "supported": true, "note": "The cited Toolformer claim lists API choice, timing, arguments, and result use."},
+    {"id": "q05", "supported": true, "note": "The cited Gorilla claim supports documentation adaptation and lower API-usage hallucination, scoped to its evaluation."},
+    {"id": "q06", "supported": true, "note": "The cited ToolBench claim gives 16,464 APIs and 49 categories."},
+    {"id": "q07", "supported": true, "note": "The cited AgentBench claims give eight environments and the three listed common failure patterns."},
+    {"id": "q08", "supported": true, "note": "The cited WebArena claims list all four domains and both rates; answer preserves the historical system and comparator context."},
+    {"id": "q09", "supported": true, "note": "The cited SWE-bench claims give the dataset scope and task definition."},
+    {"id": "q10", "supported": true, "note": "The cited tau-bench claims support the user/tool/policy setup, final-state comparison, and pass^k."},
+    {"id": "q11", "supported": true, "note": "The prompt-injection and evaluation ledgers support the threat model and the 97-task/629-case inventory."},
+    {"id": "q12", "supported": true, "note": "The disputed-metrics ledger retains 72/100 and 81/100 with separate synthetic-source dates and no consensus."},
+    {"id": "q13", "supported": true, "note": "No indexed page contains bank-specific support staffing or cost data."},
+    {"id": "q14", "supported": true, "note": "No indexed page contains an internal 2026 benchmark or commercial-agent ranking."},
+    {"id": "q15", "supported": true, "note": "The indexed pages do not measure national employment or worker wellbeing."}
+  ]
+}

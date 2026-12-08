@@ -36,4 +36,5 @@ records each source run.
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](sources/swe-agent-paper.md)
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](sources/swe-bench-paper.md)
 - [Synthetic report A: fixed tool-agent benchmark](sources/synthetic-metric-report-a.md)
+- [Synthetic report B: fixed tool-agent benchmark](sources/synthetic-metric-report-b.md)
 <!-- GENERATED PAGES END -->

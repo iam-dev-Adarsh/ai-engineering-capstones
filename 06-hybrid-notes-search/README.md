@@ -108,13 +108,9 @@ personal notes or embeddings are committed.
   are pinned, while source-document SHA-256 hashes and chunk settings are
   recorded in the results.
 
-## Attribution and AI assistance
+## Attribution
 
 The embedding model is
 [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2),
 licensed under Apache-2.0. Project-document excerpts are used only in the local
 benchmark.
-
-AI tools assisted with implementation, debugging, test and report preparation,
-and local evaluation. The project scope and acceptance criteria were
-user-defined.

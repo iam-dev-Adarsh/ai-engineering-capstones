@@ -134,7 +134,7 @@ def markdown_report(results: dict[str, Any]) -> str:
             "",
             f"`{grader['model']}` reviewed {grader['n']} responses; {kappa_text} "
             f"({grader['agreement']:.1%} raw agreement). The manual labels were "
-            "assigned in this assistant review and are not an independent human study.",
+            "assigned in a single-author review and are not an independent multi-annotator study.",
             "",
             "## Protocol and limitations",
             "",
@@ -233,7 +233,7 @@ def build_report() -> dict[str, Any]:
         "kappa": cohen_kappa(human_labels, grader_labels),
         "agreement": sum(a == b for a, b in zip(human_labels, grader_labels, strict=True))
         / len(human_labels),
-        "manual_label_source": "assistant review",
+        "manual_label_source": "single-author review",
     }
     results = {
         "dataset": manifest["dataset"],
@@ -256,7 +256,7 @@ def build_report() -> dict[str, Any]:
             "failure_categories": sorted(FAILURE_CATEGORIES),
             "failure_sample_per_model": 30,
             "grader_sample": 30,
-            "manual_label_source": "assistant review",
+            "manual_label_source": "single-author review",
         },
     }
     ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)

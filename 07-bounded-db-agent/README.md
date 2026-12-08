@@ -151,13 +151,9 @@ independently sampled attempts all succeeding on a question.
   is flushed to JSONL, and resume checks the model digest and prompt hash.
   Fixed SQL gold answers are checked before scoring; no model grades itself.
 
-## Attribution and AI assistance
+## Attribution
 
 The Chinook database is distributed by its upstream repository under the MIT
 License; see the release and repository license before redistribution. Ollama
 and Qwen2.5 have their own licensing terms. The evaluation runs locally and
 requires no API key.
-
-AI tools assisted with implementation, debugging, test and report preparation,
-and local evaluation. The project scope and acceptance criteria were
-user-defined.

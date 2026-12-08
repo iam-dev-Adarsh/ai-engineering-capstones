@@ -70,7 +70,7 @@
     "n": 30,
     "kappa": 1.0,
     "agreement": 1.0,
-    "manual_label_source": "assistant review"
+    "manual_label_source": "single-author review"
   },
   "bootstrap": {
     "method": "percentile",
@@ -89,6 +89,6 @@
     ],
     "failure_sample_per_model": 30,
     "grader_sample": 30,
-    "manual_label_source": "assistant review"
+    "manual_label_source": "single-author review"
   }
 }

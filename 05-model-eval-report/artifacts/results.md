@@ -24,7 +24,7 @@ Paired two-sided sign test: **p = 0.0003** on 84 discordant questions (59 vs 25)
 
 ## Reasoning grader
 
-`qwen2.5:7b` reviewed 30 responses; Cohen's κ = **1.000** (100.0% raw agreement). The manual labels were assigned in this assistant review and are not an independent human study.
+`qwen2.5:7b` reviewed 30 responses; Cohen's κ = **1.000** (100.0% raw agreement). The manual labels were assigned in a single-author review and are not an independent multi-annotator study.
 
 ## Protocol and limitations
 

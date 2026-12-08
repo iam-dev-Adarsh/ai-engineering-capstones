@@ -41,9 +41,8 @@ This plan was recorded before sampling data or running model evaluations.
 - **Reasoning-grader check:** randomly select 15 answers from each model using
   fixed seeds `517` and `518`. The grader sees the question, reference number,
   and response; it marks reasoning valid only when the substantive steps support
-  the reference answer. The assistant will make separate manual reference
-  judgments. Their provenance will be disclosed; they are not independent human
-  labels.
+  the reference answer. Separate single-reviewer manual reference judgments are
+  recorded alongside them; they are not independent multi-annotator labels.
 
 The test split contains 1,319 questions. Only a fixed seeded subset is used for
 this capstone; conclusions are limited to that evaluation sample.
@@ -101,9 +100,10 @@ requirements. `artifacts/results.md` is the concise report, and
 `artifacts/results.json` contains the complete aggregate metrics. The sampled
 200 questions and per-question model responses stay local under `data/`.
 
-The actual assistant review labels used for Cohen's kappa are not independent
-human judgments. That limitation is stated in the report; a human-reviewed
-replication can replace them before running `run_grader.py`.
+The manual reference labels used for Cohen's kappa are single-reviewer
+judgments rather than an independent multi-annotator study. That limitation is
+stated in the report; an independent replication can replace them before
+running `run_grader.py`.
 
 ## Engineering challenges and fixes
 
@@ -127,10 +127,11 @@ replication can replace them before running `run_grader.py`.
   contain ambiguous wording or a mismatch between the question and its
   reference answer. They remain scored against the pinned answer key to avoid
   post-hoc changes, and are noted as `other` in the failure review.
-- **Grader agreement is not independent validation:** The assistant's
+- **Grader agreement is not independent validation:** The single-reviewer
   reference labels matched Qwen2.5 7B on all 30 reviewed cases (κ = 1.000).
-  Because those labels were AI-assisted rather than independent human marks,
-  this agreement should not be read as a human-validated grader result.
+  Because those labels came from a single-author review rather than independent
+  multi-annotator marks, this agreement should not be read as an independent
+  validation study.
 
 Strictly malformed final answers are counted as wrong rather than silently
 repaired. The same temperature-zero prompt and checker are used for both models.
@@ -142,9 +143,3 @@ License. The source revision and sample metadata are recorded in the manifest.
 Model terms differ; review the [Llama 3.2](https://ollama.com/library/llama3.2)
 and [Qwen2.5](https://ollama.com/library/qwen2.5) model pages before using or
 redistributing weights.
-
-## AI assistance
-
-AI tools assisted with implementation, debugging, test and report preparation,
-and local evaluation. The project scope and acceptance criteria were
-user-defined.

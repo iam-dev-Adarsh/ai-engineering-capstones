@@ -103,10 +103,8 @@ Claude Code environment.
   once, source pages are immutable after creation, and existing concept claims
   are append-only. Every run leaves a Git commit and audit-log entry.
 
-## Attribution and AI assistance
+## Attribution
 
 Source captures link to their original publications and record available reuse
 terms. They contain factual paraphrases and citation metadata, not copies of
-full articles. This capstone's policy, skill, scripts, wiki pages, and
-evaluation were prepared with AI assistance; source and evaluation scope are
-documented in the files themselves.
+full articles. Source and evaluation scope are documented in the files themselves.

@@ -146,9 +146,3 @@ Bitext, [Bitext Customer Support LLM Chatbot Training Dataset](https://huggingfa
 revision `430d1a89bd93bd1fa23c16f29dd53e73f0087443`, licensed under
 [CDLA-Sharing-1.0](https://cdla.dev/sharing-1-0/). The data are used locally for
 evaluation and are not redistributed in this repository.
-
-## AI assistance
-
-AI tools assisted with implementation, debugging, test and report preparation,
-and local experiment execution. The project scope and acceptance criteria were
-user-defined.

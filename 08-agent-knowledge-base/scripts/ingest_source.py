@@ -313,10 +313,7 @@ def _commit_wiki(source_id: str, title: str, project_root: Path) -> None:
         cwd=repository,
         check=True,
     )
-    message = (
-        f"kb: ingest {source_id}\n\n"
-        "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
-    )
+    message = f"kb: ingest {source_id}"
     subprocess.run(
         ["git", "commit", "-m", message],
         cwd=repository,

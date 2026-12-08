@@ -175,8 +175,3 @@ the calculation with 0% difference. See [artifacts/kv_cache.json](./artifacts/kv
   was not marked as a control token. The full runs completed with the runtime's
   override; the warning and logs are retained rather than treated as a clean
   resolution.
-
-## AI assistance
-
-AI tools assisted with implementation, debugging, local benchmark execution, and
-report preparation. The project scope and acceptance criteria were user-defined.

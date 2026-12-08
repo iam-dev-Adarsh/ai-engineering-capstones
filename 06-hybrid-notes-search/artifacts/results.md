@@ -1,6 +1,6 @@
 # Hybrid notes search scorecard
 
-Corpus: 10 project documents, 67 chunks at about 300 words each.
+Corpus: 10 project documents, 64 chunks at about 300 words each.
 
 Embedding model: `sentence-transformers/all-MiniLM-L6-v2` at pinned revision `1110a243fdf4706b3f48f1d95db1a4f5529b4d41`. Evaluation: 20 questions, one evidence-backed answer group per question, query-level recall@5.
 

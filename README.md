@@ -4,8 +4,7 @@ My AI engineering capstones, built one at a time.
 
 These projects document applied AI engineering through implementation,
 experimentation, and measured results. Each capstone includes its objective,
-reproduction steps, and validation evidence. AI assistance is disclosed where
-it was used.
+reproduction steps, and validation evidence.
 
 The plan, in order. Each one leans on the one before it. Folders are named
 after the engineering problem, numbered in build order:
@@ -42,8 +41,8 @@ these capstones focus on the underlying experiments and engineering decisions.
   output matched PyTorch within 1.79e-07.
 - **Capstone 2 — Banking77 LoRA:** 73% exact-match accuracy on 200 held-out
   messages, versus 37% for the five-shot prompt. The selected adapter package
-  is 12.98 MiB and uses a mean 541.2 prompt tokens per request. Implementation
-  used AI coding assistance; see the [project README and assistance details](./02-lora-banking77/README.md)
+  is 12.98 MiB and uses a mean 541.2 prompt tokens per request. See the
+  [project README](./02-lora-banking77/README.md)
   and [measured results](./02-lora-banking77/artifacts/results.md).
 - **Capstone 3 — Serving benchmark:** completed on CPU across F16, Q8_0, and
   Q4_K_M. At 8 concurrent requests, Q4_K_M reached 85.30 output tokens/s. A

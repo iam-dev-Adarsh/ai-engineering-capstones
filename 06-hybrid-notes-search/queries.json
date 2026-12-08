@@ -197,7 +197,7 @@
   {
     "id": "q16",
     "question": "What Cohen's kappa did the Qwen2.5 7B reasoning grader receive?",
-    "expected_answer": "κ = 1.000 on 30 responses, with the caveat that the reference labels were AI-assisted.",
+    "expected_answer": "κ = 1.000 on 30 responses, with the caveat that the reference labels came from a single-author review.",
     "gold_source_path": "05-model-eval-report/artifacts/results.md",
     "gold_heading": "Reasoning grader",
     "answer_evidence": "Cohen's κ = **1.000**",

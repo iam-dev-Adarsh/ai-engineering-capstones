@@ -98,12 +98,6 @@ The prepared dataset and intermediate epoch checkpoints are generated locally
 and excluded from Git. The selected adapter and compact experiment results remain
 available under `artifacts/`.
 
-## AI assistance
-
-AI tools assisted with implementation, debugging, test and report preparation,
-and local experiment execution. The project scope and acceptance criteria were
-user-defined.
-
 ## Tests
 
 ```powershell

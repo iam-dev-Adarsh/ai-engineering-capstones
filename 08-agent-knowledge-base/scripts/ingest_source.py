@@ -290,6 +290,12 @@ def _append_log(
         f"[{record['title']}](sources/{source_id}.md); updated {links}; "
         f"raw SHA-256 `{digest}`.\n"
     )
+    text = re.sub(
+        r"(?m)^updated: \d{4}-\d{2}-\d{2}$",
+        f"updated: {date.today().isoformat()}",
+        text,
+        count=1,
+    )
     log_path.write_text(text.rstrip() + "\n\n" + line, encoding="utf-8")
 
 

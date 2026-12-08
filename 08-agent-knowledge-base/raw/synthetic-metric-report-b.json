@@ -1,0 +1,26 @@
+{
+  "source_id": "synthetic-metric-report-b",
+  "title": "Synthetic report B: fixed tool-agent benchmark",
+  "authors": "Capstone test fixture",
+  "source_type": "synthetic disagreement fixture, not a publication",
+  "publication_date": "2024-02-15",
+  "date_label": "Invented fixture date",
+  "accessed_date": "2026-12-08",
+  "url": "https://example.invalid/synthetic-metric-report-b",
+  "rights": "Original synthetic fixture authored for this capstone; not empirical research.",
+  "summary": "This intentionally invented record conflicts with synthetic report A on one number. The value is fictional and must not be presented as a real agent result.",
+  "concepts": [
+    {"slug": "disputed-metrics", "title": "Disputed metrics"}
+  ],
+  "claims": [
+    {
+      "claim_id": "report-b-success-rate",
+      "concept": "disputed-metrics",
+      "statement": "In the fictional fixed 100-task tool-agent benchmark, report B records 81 successful tasks.",
+      "scope": "Synthetic fixture; same fictional benchmark definition as report A.",
+      "metric_key": "fixture.tool-agent.fixed-100.success-rate.v1",
+      "value": 81,
+      "unit": "successes out of 100"
+    }
+  ]
+}

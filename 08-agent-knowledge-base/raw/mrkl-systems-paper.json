@@ -1,0 +1,23 @@
+{
+  "source_id": "mrkl-systems-paper",
+  "title": "MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning",
+  "authors": "Karpas et al.",
+  "source_type": "research paper",
+  "publication_date": "2022-05-01",
+  "date_label": "Submitted to arXiv",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2205.00445",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "MRKL proposes a modular system that combines language models with external knowledge and discrete reasoning modules to address limitations of language-only processing.",
+  "concepts": [
+    {"slug": "agent-architecture", "title": "Agent architecture"}
+  ],
+  "claims": [
+    {
+      "claim_id": "modular-neurosymbolic-system",
+      "concept": "agent-architecture",
+      "statement": "MRKL describes a modular architecture pairing language models with external knowledge sources and discrete reasoning modules.",
+      "scope": "The paper's proposed system architecture."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_id": "osworld-paper",
+  "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+  "authors": "Xie et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-05-30",
+  "date_label": "Latest arXiv revision (v2)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2404.07972",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "OSWorld evaluates multimodal agents in real computer environments using tasks that span applications and operating systems with execution-based checks.",
+  "concepts": [
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "369-computer-tasks",
+      "concept": "agent-evaluation",
+      "statement": "The paper introduces a benchmark of 369 computer tasks involving real web and desktop applications.",
+      "scope": "The OSWorld benchmark described in arXiv version 2."
+    },
+    {
+      "claim_id": "execution-based-checks",
+      "concept": "agent-evaluation",
+      "statement": "OSWorld tasks include initial-state setups and custom execution-based evaluation scripts intended to make evaluation reproducible.",
+      "scope": "The benchmark design described by the authors."
+    }
+  ]
+}

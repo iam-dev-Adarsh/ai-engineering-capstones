@@ -1,0 +1,29 @@
+{
+  "source_id": "react-paper",
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "authors": "Yao et al.",
+  "source_type": "research paper",
+  "publication_date": "2023-03-10",
+  "date_label": "Latest arXiv revision (v3)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2210.03629",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "ReAct studies language models that interleave reasoning traces with task actions, using observations from external sources to update plans and respond to exceptions.",
+  "concepts": [
+    {"slug": "agent-loops", "title": "Agent loops"}
+  ],
+  "claims": [
+    {
+      "claim_id": "interleaved-steps",
+      "concept": "agent-loops",
+      "statement": "ReAct interleaves reasoning traces and task-specific actions so observations from external sources can inform later steps.",
+      "scope": "The paper's proposed prompting and action pattern."
+    },
+    {
+      "claim_id": "plan-updates",
+      "concept": "agent-loops",
+      "statement": "The authors describe reasoning traces as helping track and update plans and handle exceptions during interaction.",
+      "scope": "A motivation in the paper abstract."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_id": "toolformer-paper",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "authors": "Schick et al.",
+  "source_type": "research paper",
+  "publication_date": "2023-02-09",
+  "date_label": "Submitted to arXiv",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2302.04761",
+  "rights": "The arXiv record lists a non-exclusive distribution license; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "Toolformer presents a self-supervised method for teaching a language model when to call APIs, what arguments to use, and how to incorporate returned results.",
+  "concepts": [
+    {"slug": "tool-calling", "title": "Tool calling"}
+  ],
+  "claims": [
+    {
+      "claim_id": "self-supervised-api-use",
+      "concept": "tool-calling",
+      "statement": "Toolformer trains a model to select which API to call, when to call it, what arguments to pass, and how to use the result.",
+      "scope": "The paper's self-supervised tool-use method."
+    }
+  ]
+}

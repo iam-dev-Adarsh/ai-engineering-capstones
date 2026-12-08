@@ -1,0 +1,33 @@
+{
+  "source_id": "toolbench-paper",
+  "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+  "authors": "Qin et al.",
+  "source_type": "research paper",
+  "publication_date": "2023-10-03",
+  "date_label": "Latest arXiv revision (v2)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2307.16789",
+  "rights": "The arXiv record lists a non-exclusive distribution license; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "ToolLLM introduces a tool-use training and evaluation framework. Its ToolBench dataset was assembled from real-world APIs, generated instructions, and annotated solution paths.",
+  "concepts": [
+    {"slug": "tool-calling", "title": "Tool calling"},
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "toolbench-corpus-size",
+      "concept": "agent-evaluation",
+      "statement": "The paper reports that ToolBench collected 16,464 RESTful APIs across 49 categories.",
+      "scope": "The dataset described in the paper's v2 abstract.",
+      "metric_key": "toolbench.api-count.v1",
+      "value": 16464,
+      "unit": "APIs"
+    },
+    {
+      "claim_id": "toolllm-retriever",
+      "concept": "tool-calling",
+      "statement": "ToolLLM pairs a tool-use model with an API retriever to recommend tools for instructions.",
+      "scope": "The framework described in the paper."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "agentbench-paper.json": "1753f1e3d5aceaed16065ecb40bb64d57e38741c0d5e5334d8f3c430a9b0a750",
+    "agentdojo-paper.json": "42a335979334dafd2235553cc720d8589a4f61e3cef3e732cf693c1651b83294",
+    "anthropic-building-effective-agents.json": "459960660129bbcaac42f1b6d234d6e4e6111963a2d7b7f683571e10a37edb84",
+    "gorilla-paper.json": "f742f7a42102ce2c1b95b0e52284cdf65c3103f8c4ff225b64ab8fd8f0e78239",
+    "mrkl-systems-paper.json": "8a22dceeac53f1dcb6af3871984c6acc05c14f1ef09a0e2e7e48f8b3f0c51d31",
+    "openai-function-calling.json": "d51f587f6aee24400bb200d059dc07210d3f49727894545f566347abb4dc4c00",
+    "osworld-paper.json": "386764590bbd91785dba8c3749748297582134d14cb1cc0a31b97252fc1777e2",
+    "owasp-prompt-injection-guidance.json": "9eb6facf5e7e432db2502ff218375a6b4425727ae7af5b2b6ce03d51e13e0e24",
+    "react-paper.json": "0605ae351dfe07166321d45b3f0de17ecd9733d9bad794e75cacfc15724ee2b3",
+    "sqlite-read-only-uris.json": "5b2aaecf12370a4042c829660ed677f28633c945d2cae958fb663bc1ed904d82",
+    "swe-agent-paper.json": "0d5d892d6bd579b9426d230a02d64b23250e9f06517569ba8019fddd972e5406",
+    "swe-bench-paper.json": "f1adafff9cd79e96660da7935c4c0d47220400516f7ea18f3cf8a2d258a5c540",
+    "synthetic-metric-report-a.json": "cba6e586b119da2fdb398ee6305f3b038f853f4999bfab46dacc752497f0235b",
+    "synthetic-metric-report-b.json": "2dc298a81a90c1391272ad8f99f821e0c872d31300eaf8e4c0416ec9116def27",
+    "tau-bench-paper.json": "bfc91c5c9530379483ea085b309e5904020be07b74020493749fd13f39e31e09",
+    "toolbench-paper.json": "ad4ac34366ee1373184a471dfb3f2849b42e28b11bff34d95b749ba77138fb4d",
+    "toolformer-paper.json": "2b062db2ef25601e10104bdcbdd26f29f03de7d66173b7a6e2cbe2270fbd97f3",
+    "webarena-paper.json": "09b79e4d459385b6a80f7f35f0d901d7bd5e09798da7561bff970d03fe3f04e2"
+  }
+}

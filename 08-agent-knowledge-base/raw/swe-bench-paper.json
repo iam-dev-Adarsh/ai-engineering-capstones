@@ -1,0 +1,29 @@
+{
+  "source_id": "swe-bench-paper",
+  "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+  "authors": "Jimenez et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-11-11",
+  "date_label": "Latest arXiv revision (v3)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2310.06770",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "SWE-bench evaluates whether a language model can modify a codebase to resolve a real issue described in a GitHub issue and pull request.",
+  "concepts": [
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "benchmark-scope",
+      "concept": "agent-evaluation",
+      "statement": "The paper describes SWE-bench as 2,294 software engineering problems from real GitHub issues and pull requests across 12 Python repositories.",
+      "scope": "The dataset described in arXiv version 3."
+    },
+    {
+      "claim_id": "task-definition",
+      "concept": "agent-evaluation",
+      "statement": "For each SWE-bench task, a model receives a codebase and issue description and is asked to edit the codebase to address the issue.",
+      "scope": "The benchmark's task definition."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_id": "agentbench-paper",
+  "title": "AgentBench: Evaluating LLMs as Agents",
+  "authors": "Liu et al.",
+  "source_type": "research paper",
+  "publication_date": "2025-10-04",
+  "date_label": "Latest arXiv revision (v3)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2308.03688",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "AgentBench evaluates language models in interactive environments and analyzes common reasons for agent failures.",
+  "concepts": [
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "eight-environments",
+      "concept": "agent-evaluation",
+      "statement": "AgentBench is described as a multidimensional benchmark with eight distinct interactive environments.",
+      "scope": "The benchmark described in arXiv version 3."
+    },
+    {
+      "claim_id": "failure-causes",
+      "concept": "agent-evaluation",
+      "statement": "The paper identifies weak long-term reasoning, decision-making, and instruction following as common obstacles for usable agents.",
+      "scope": "Failure analysis reported by the authors."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_id": "openai-function-calling",
+  "title": "Function calling",
+  "authors": "OpenAI",
+  "source_type": "API documentation",
+  "publication_date": "2026-12-08",
+  "date_label": "Documentation snapshot (no publication date listed)",
+  "accessed_date": "2026-12-08",
+  "url": "https://developers.openai.com/api/docs/guides/function-calling",
+  "rights": "Documentation is linked, not reproduced; consult OpenAI's documentation terms.",
+  "summary": "The guide explains tool definitions, model tool-call requests, application-side execution, and returning tool output to the model as a multi-step API interaction.",
+  "concepts": [
+    {"slug": "tool-calling", "title": "Tool calling"}
+  ],
+  "claims": [
+    {
+      "claim_id": "application-executes",
+      "concept": "tool-calling",
+      "statement": "A tool call is a model response requesting a function; the application executes the function and returns its output to the model.",
+      "scope": "The guide's documented function-calling flow."
+    },
+    {
+      "claim_id": "multi-step-flow",
+      "concept": "tool-calling",
+      "statement": "A tool interaction can require another model request after application-side execution before the model returns a final response.",
+      "scope": "The guide's five-step tool-calling sequence."
+    }
+  ]
+}

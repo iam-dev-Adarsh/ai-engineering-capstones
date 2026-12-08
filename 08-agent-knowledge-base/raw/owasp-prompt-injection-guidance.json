@@ -1,0 +1,30 @@
+{
+  "source_id": "owasp-prompt-injection-guidance",
+  "title": "LLM Prompt Injection Prevention Cheat Sheet",
+  "authors": "OWASP",
+  "source_type": "security guidance",
+  "publication_date": "2026-12-08",
+  "date_label": "Guidance snapshot (no publication date listed)",
+  "accessed_date": "2026-12-08",
+  "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+  "rights": "The guidance is linked, not reproduced; consult the OWASP project's reuse terms.",
+  "summary": "The OWASP guidance treats prompt injection as an application risk and emphasizes that screening and prompt wording alone are not enforcement boundaries.",
+  "concepts": [
+    {"slug": "prompt-injection", "title": "Prompt injection"},
+    {"slug": "least-privilege", "title": "Least privilege"}
+  ],
+  "claims": [
+    {
+      "claim_id": "external-data-is-untrusted",
+      "concept": "prompt-injection",
+      "statement": "The guide identifies external documents, web pages, email, and other retrieved content as possible sources of instructions that should be treated as untrusted data.",
+      "scope": "OWASP's application-security guidance for LLM systems."
+    },
+    {
+      "claim_id": "tool-boundary-controls",
+      "concept": "least-privilege",
+      "statement": "The guide says input screening is not a security boundary and recommends enforcing permissions and parameter validation at the tool boundary, applying least privilege, and requiring approval for consequential actions.",
+      "scope": "Defensive guidance; controls should be enforced by the application."
+    }
+  ]
+}

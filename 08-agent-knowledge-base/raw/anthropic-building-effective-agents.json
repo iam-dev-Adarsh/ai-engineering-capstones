@@ -1,0 +1,30 @@
+{
+  "source_id": "anthropic-building-effective-agents",
+  "title": "Building effective AI agents",
+  "authors": "Anthropic",
+  "source_type": "engineering guidance",
+  "publication_date": "2026-10-09",
+  "date_label": "Modified (originally published 2024-12-19)",
+  "accessed_date": "2026-12-08",
+  "url": "https://www.anthropic.com/research/building-effective-agents",
+  "rights": "Metadata and original paraphrases only; consult Anthropic's site terms for the linked article.",
+  "summary": "Anthropic describes patterns for composing LLM calls and tools, distinguishes predefined workflows from dynamically directed agents, and recommends increasing system complexity only when needed.",
+  "concepts": [
+    {"slug": "agent-architecture", "title": "Agent architecture"},
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "architecture-distinction",
+      "concept": "agent-architecture",
+      "statement": "The article distinguishes workflows, which follow predefined code paths, from agents, which dynamically direct their process and tool use.",
+      "scope": "Anthropic's terminology for LLM agentic systems."
+    },
+    {
+      "claim_id": "complexity-tradeoff",
+      "concept": "agent-evaluation",
+      "statement": "The article recommends starting with the simplest adequate solution because agentic systems can trade latency and cost for task performance.",
+      "scope": "Engineering guidance, not a universal measured effect."
+    }
+  ]
+}

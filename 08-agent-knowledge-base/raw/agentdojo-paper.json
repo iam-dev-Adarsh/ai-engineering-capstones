@@ -1,0 +1,30 @@
+{
+  "source_id": "agentdojo-paper",
+  "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+  "authors": "Debenedetti et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-11-24",
+  "date_label": "Latest arXiv revision (v3)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2406.13352",
+  "rights": "The arXiv record lists a non-exclusive distribution license; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "AgentDojo is an extensible evaluation environment for tool-using agents that process untrusted data, measuring task completion alongside prompt-injection security properties.",
+  "concepts": [
+    {"slug": "prompt-injection", "title": "Prompt injection"},
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "untrusted-tool-data",
+      "concept": "prompt-injection",
+      "statement": "AgentDojo studies prompt injection in agents that use tools over untrusted external data.",
+      "scope": "The threat model and evaluation setting described by the authors."
+    },
+    {
+      "claim_id": "benchmark-inventory",
+      "concept": "agent-evaluation",
+      "statement": "The paper reports 97 realistic tasks and 629 security test cases in AgentDojo.",
+      "scope": "The benchmark inventory in arXiv version 3."
+    }
+  ]
+}

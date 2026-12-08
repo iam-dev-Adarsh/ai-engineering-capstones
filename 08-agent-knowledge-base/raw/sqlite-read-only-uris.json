@@ -1,0 +1,23 @@
+{
+  "source_id": "sqlite-read-only-uris",
+  "title": "Uniform Resource Identifiers",
+  "authors": "SQLite",
+  "source_type": "database documentation",
+  "publication_date": "2026-12-08",
+  "date_label": "Documentation snapshot (page has no publication date)",
+  "accessed_date": "2026-12-08",
+  "url": "https://www.sqlite.org/uri.html",
+  "rights": "Documentation is linked, not reproduced; consult SQLite's documentation terms.",
+  "summary": "SQLite documents URI filenames and query parameters that configure database connections, including opening a database in read-only mode.",
+  "concepts": [
+    {"slug": "read-only-data-access", "title": "Read-only data access"}
+  ],
+  "claims": [
+    {
+      "claim_id": "mode-ro",
+      "concept": "read-only-data-access",
+      "statement": "SQLite URI filenames support the mode=ro query parameter to open a database read-only when URI processing is enabled.",
+      "scope": "SQLite URI filename behavior; support and URI enablement depend on the application binding."
+    }
+  ]
+}

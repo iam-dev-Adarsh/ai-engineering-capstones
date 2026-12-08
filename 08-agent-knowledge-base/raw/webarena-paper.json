@@ -1,0 +1,32 @@
+{
+  "source_id": "webarena-paper",
+  "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+  "authors": "Zhou et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-04-16",
+  "date_label": "Latest arXiv revision (v4)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2307.13854",
+  "rights": "The arXiv record lists a non-exclusive distribution license; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "WebArena is a reproducible interactive web environment with fully functional sites and long-horizon tasks intended to assess functional task completion.",
+  "concepts": [
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "four-web-domains",
+      "concept": "agent-evaluation",
+      "statement": "WebArena's environment includes fully functional websites from e-commerce, online forums, collaborative software development, and content management.",
+      "scope": "The four domains in the paper's v4 abstract."
+    },
+    {
+      "claim_id": "end-to-end-challenge",
+      "concept": "agent-evaluation",
+      "statement": "The paper reports 14.41% end-to-end success for its best GPT-4-based agent and 78.24% for human performance.",
+      "scope": "The authors' evaluated tasks and setup; not a current-model comparison.",
+      "metric_key": "webarena.task-success.paper-v4",
+      "value": "14.41",
+      "unit": "percent for best reported GPT-4-based agent"
+    }
+  ]
+}

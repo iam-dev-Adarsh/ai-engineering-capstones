@@ -1,0 +1,30 @@
+{
+  "source_id": "swe-agent-paper",
+  "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+  "authors": "Yang et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-11-11",
+  "date_label": "Latest arXiv revision (v3)",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2405.15793",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "SWE-agent studies the interface between an agent and its software environment, introducing a custom agent-computer interface for repository work.",
+  "concepts": [
+    {"slug": "agent-architecture", "title": "Agent architecture"},
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "agent-computer-interface",
+      "concept": "agent-architecture",
+      "statement": "SWE-agent's custom agent-computer interface is designed to help an agent create and edit files, navigate repositories, and run tests and other programs.",
+      "scope": "The interface described in the paper."
+    },
+    {
+      "claim_id": "interface-affects-performance",
+      "concept": "agent-evaluation",
+      "statement": "The authors report that interface design can affect agent behavior and performance on software tasks.",
+      "scope": "The SWE-agent evaluation setting."
+    }
+  ]
+}

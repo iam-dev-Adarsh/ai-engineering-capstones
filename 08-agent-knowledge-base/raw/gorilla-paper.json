@@ -1,0 +1,23 @@
+{
+  "source_id": "gorilla-paper",
+  "title": "Gorilla: Large Language Model Connected with Massive APIs",
+  "authors": "Patil et al.",
+  "source_type": "research paper",
+  "publication_date": "2023-05-24",
+  "date_label": "Submitted to arXiv",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2305.15334",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "Gorilla studies API-call generation and reports that combining the model with a document retriever helps it adapt to API documentation changes and reduces hallucinated API usage.",
+  "concepts": [
+    {"slug": "tool-calling", "title": "Tool calling"}
+  ],
+  "claims": [
+    {
+      "claim_id": "retrieval-for-api-changes",
+      "concept": "tool-calling",
+      "statement": "The paper reports that a document retriever helps Gorilla adapt to test-time API documentation changes and mitigates API-usage hallucinations.",
+      "scope": "The authors' evaluated model and APIBench setting; not a guarantee for other systems."
+    }
+  ]
+}

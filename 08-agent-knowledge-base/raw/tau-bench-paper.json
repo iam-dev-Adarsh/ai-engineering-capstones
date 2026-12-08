@@ -1,0 +1,29 @@
+{
+  "source_id": "tau-bench-paper",
+  "title": "Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+  "authors": "Yao et al.",
+  "source_type": "research paper",
+  "publication_date": "2024-06-17",
+  "date_label": "Submitted to arXiv",
+  "accessed_date": "2026-12-08",
+  "url": "https://arxiv.org/abs/2406.12045",
+  "rights": "The arXiv record lists CC BY 4.0 for the paper; this repository stores metadata and paraphrases, not paper text.",
+  "summary": "Tau-bench evaluates multi-turn interactions between users and tool-using agents under domain policies, comparing final state with a target and measuring reliability across repeated trials.",
+  "concepts": [
+    {"slug": "agent-evaluation", "title": "Agent evaluation"}
+  ],
+  "claims": [
+    {
+      "claim_id": "policy-guided-interaction",
+      "concept": "agent-evaluation",
+      "statement": "Tau-bench simulates conversations between a user and an agent with domain-specific tools and policy guidelines.",
+      "scope": "The benchmark design described in the paper."
+    },
+    {
+      "claim_id": "pass-k-reliability",
+      "concept": "agent-evaluation",
+      "statement": "The benchmark compares the final database state with an annotated goal state and proposes pass^k to assess consistency over repeated trials.",
+      "scope": "The paper's evaluation method."
+    }
+  ]
+}

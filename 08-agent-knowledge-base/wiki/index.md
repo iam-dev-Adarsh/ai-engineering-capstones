@@ -16,6 +16,7 @@ records each source run.
 <!-- GENERATED PAGES START -->
 - [Agent architecture](concepts/agent-architecture.md)
 - [Agent evaluation](concepts/agent-evaluation.md)
+- [Least privilege](concepts/least-privilege.md)
 - [Prompt injection](concepts/prompt-injection.md)
 - [Tool calling](concepts/tool-calling.md)
 - [Reliable tool-using LLM agents](overview.md)
@@ -26,4 +27,5 @@ records each source run.
 - [MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning](sources/mrkl-systems-paper.md)
 - [Function calling](sources/openai-function-calling.md)
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md)
+- [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md)
 <!-- GENERATED PAGES END -->

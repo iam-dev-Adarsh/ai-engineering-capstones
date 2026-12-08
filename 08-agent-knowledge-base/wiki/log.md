@@ -22,3 +22,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [Function calling](sources/openai-function-calling.md); updated [tool-calling](concepts/tool-calling.md); raw SHA-256 `d51f587f6aee24400bb200d059dc07210d3f49727894545f566347abb4dc4c00`.
 
 - 2026-12-08 — Ingested [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](sources/osworld-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `386764590bbd91785dba8c3749748297582134d14cb1cc0a31b97252fc1777e2`.
+
+- 2026-12-08 — Ingested [LLM Prompt Injection Prevention Cheat Sheet](sources/owasp-prompt-injection-guidance.md); updated [least-privilege](concepts/least-privilege.md), [prompt-injection](concepts/prompt-injection.md); raw SHA-256 `9eb6facf5e7e432db2502ff218375a6b4425727ae7af5b2b6ce03d51e13e0e24`.

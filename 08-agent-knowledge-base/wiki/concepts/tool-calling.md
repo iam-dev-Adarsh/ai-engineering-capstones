@@ -14,3 +14,17 @@ updated: 2026-12-08
 - **Source date:** 2023-05-24
 - **Source:** [Gorilla: Large Language Model Connected with Massive APIs](../sources/gorilla-paper.md).
 - **Scope:** The authors' evaluated model and APIBench setting; not a guarantee for other systems.
+
+### application-executes
+
+- **Claim:** A tool call is a model response requesting a function; the application executes the function and returns its output to the model.
+- **Source date:** 2026-12-08
+- **Source:** [Function calling](../sources/openai-function-calling.md).
+- **Scope:** The guide's documented function-calling flow.
+
+### multi-step-flow
+
+- **Claim:** A tool interaction can require another model request after application-side execution before the model returns a final response.
+- **Source date:** 2026-12-08
+- **Source:** [Function calling](../sources/openai-function-calling.md).
+- **Scope:** The guide's five-step tool-calling sequence.

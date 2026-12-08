@@ -42,3 +42,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](sources/toolbench-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md), [tool-calling](concepts/tool-calling.md); raw SHA-256 `ad4ac34366ee1373184a471dfb3f2849b42e28b11bff34d95b749ba77138fb4d`.
 
 - 2026-12-08 — Ingested [Toolformer: Language Models Can Teach Themselves to Use Tools](sources/toolformer-paper.md); updated [tool-calling](concepts/tool-calling.md); raw SHA-256 `2b062db2ef25601e10104bdcbdd26f29f03de7d66173b7a6e2cbe2270fbd97f3`.
+
+- 2026-12-08 — Ingested [WebArena: A Realistic Web Environment for Building Autonomous Agents](sources/webarena-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `09b79e4d459385b6a80f7f35f0d901d7bd5e09798da7561bff970d03fe3f04e2`.

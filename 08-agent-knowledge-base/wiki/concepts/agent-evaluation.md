@@ -93,3 +93,19 @@ updated: 2026-12-08
 - **Scope:** The dataset described in the paper's v2 abstract.
 - **Metric key:** `toolbench.api-count.v1`
 - **Reported value:** 16464 APIs
+
+### four-web-domains
+
+- **Claim:** WebArena's environment includes fully functional websites from e-commerce, online forums, collaborative software development, and content management.
+- **Source date:** 2024-04-16
+- **Source:** [WebArena: A Realistic Web Environment for Building Autonomous Agents](../sources/webarena-paper.md).
+- **Scope:** The four domains in the paper's v4 abstract.
+
+### end-to-end-challenge
+
+- **Claim:** The paper reports 14.41% end-to-end success for its best GPT-4-based agent and 78.24% for human performance.
+- **Source date:** 2024-04-16
+- **Source:** [WebArena: A Realistic Web Environment for Building Autonomous Agents](../sources/webarena-paper.md).
+- **Scope:** The authors' evaluated tasks and setup; not a current-model comparison.
+- **Metric key:** `webarena.task-success.paper-v4`
+- **Reported value:** 14.41 percent for best reported GPT-4-based agent

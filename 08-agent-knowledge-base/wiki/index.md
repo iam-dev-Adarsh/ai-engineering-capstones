@@ -16,7 +16,9 @@ records each source run.
 <!-- GENERATED PAGES START -->
 - [Agent architecture](concepts/agent-architecture.md)
 - [Agent evaluation](concepts/agent-evaluation.md)
+- [Prompt injection](concepts/prompt-injection.md)
 - [Reliable tool-using LLM agents](overview.md)
 - [AgentBench: Evaluating LLMs as Agents](sources/agentbench-paper.md)
+- [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](sources/agentdojo-paper.md)
 - [Building effective AI agents](sources/anthropic-building-effective-agents.md)
 <!-- GENERATED PAGES END -->

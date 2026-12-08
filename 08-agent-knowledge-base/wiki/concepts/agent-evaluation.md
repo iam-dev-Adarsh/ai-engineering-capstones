@@ -28,3 +28,10 @@ updated: 2026-12-08
 - **Source date:** 2025-10-04
 - **Source:** [AgentBench: Evaluating LLMs as Agents](../sources/agentbench-paper.md).
 - **Scope:** Failure analysis reported by the authors.
+
+### benchmark-inventory
+
+- **Claim:** The paper reports 97 realistic tasks and 629 security test cases in AgentDojo.
+- **Source date:** 2024-11-24
+- **Source:** [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](../sources/agentdojo-paper.md).
+- **Scope:** The benchmark inventory in arXiv version 3.

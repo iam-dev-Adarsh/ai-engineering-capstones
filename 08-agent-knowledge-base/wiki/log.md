@@ -8,3 +8,5 @@ updated: 2026-12-08
 
 This log is append-only. One line records one source ingestion; source links and
 dates point to the evidence pages. See the [overview](overview.md).
+
+- 2026-12-08 — Ingested [Building effective AI agents](sources/anthropic-building-effective-agents.md); updated [agent-architecture](concepts/agent-architecture.md), [agent-evaluation](concepts/agent-evaluation.md); raw SHA-256 `459960660129bbcaac42f1b6d234d6e4e6111963a2d7b7f683571e10a37edb84`.

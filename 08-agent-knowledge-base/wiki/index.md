@@ -14,4 +14,8 @@ records each source run.
 ## Pages
 
 <!-- GENERATED PAGES START -->
+- [Agent architecture](concepts/agent-architecture.md)
+- [Agent evaluation](concepts/agent-evaluation.md)
+- [Reliable tool-using LLM agents](overview.md)
+- [Building effective AI agents](sources/anthropic-building-effective-agents.md)
 <!-- GENERATED PAGES END -->

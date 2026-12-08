@@ -23,4 +23,5 @@ records each source run.
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](sources/agentdojo-paper.md)
 - [Building effective AI agents](sources/anthropic-building-effective-agents.md)
 - [Gorilla: Large Language Model Connected with Massive APIs](sources/gorilla-paper.md)
+- [MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning](sources/mrkl-systems-paper.md)
 <!-- GENERATED PAGES END -->

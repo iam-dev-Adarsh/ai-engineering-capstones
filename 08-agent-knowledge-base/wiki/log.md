@@ -16,3 +16,5 @@ dates point to the evidence pages. See the [overview](overview.md).
 - 2026-12-08 — Ingested [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](sources/agentdojo-paper.md); updated [agent-evaluation](concepts/agent-evaluation.md), [prompt-injection](concepts/prompt-injection.md); raw SHA-256 `42a335979334dafd2235553cc720d8589a4f61e3cef3e732cf693c1651b83294`.
 
 - 2026-12-08 — Ingested [Gorilla: Large Language Model Connected with Massive APIs](sources/gorilla-paper.md); updated [tool-calling](concepts/tool-calling.md); raw SHA-256 `f742f7a42102ce2c1b95b0e52284cdf65c3103f8c4ff225b64ab8fd8f0e78239`.
+
+- 2026-12-08 — Ingested [MRKL Systems: A Modular, Neuro-Symbolic Architecture That Combines Large Language Models, External Knowledge Sources and Discrete Reasoning](sources/mrkl-systems-paper.md); updated [agent-architecture](concepts/agent-architecture.md); raw SHA-256 `8a22dceeac53f1dcb6af3871984c6acc05c14f1ef09a0e2e7e48f8b3f0c51d31`.

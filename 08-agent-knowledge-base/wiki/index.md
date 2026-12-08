@@ -39,4 +39,5 @@ records each source run.
 - [Synthetic report B: fixed tool-agent benchmark](sources/synthetic-metric-report-b.md)
 - [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](sources/tau-bench-paper.md)
 - [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](sources/toolbench-paper.md)
+- [Toolformer: Language Models Can Teach Themselves to Use Tools](sources/toolformer-paper.md)
 <!-- GENERATED PAGES END -->

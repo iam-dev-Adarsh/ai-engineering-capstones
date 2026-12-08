@@ -35,3 +35,10 @@ updated: 2026-12-08
 - **Source date:** 2023-10-03
 - **Source:** [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](../sources/toolbench-paper.md).
 - **Scope:** The framework described in the paper.
+
+### self-supervised-api-use
+
+- **Claim:** Toolformer trains a model to select which API to call, when to call it, what arguments to pass, and how to use the result.
+- **Source date:** 2023-02-09
+- **Source:** [Toolformer: Language Models Can Teach Themselves to Use Tools](../sources/toolformer-paper.md).
+- **Scope:** The paper's self-supervised tool-use method.

@@ -1,0 +1,1417 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "selected_checkpoint": "checkpoints\\checkpoint-750",
+  "selected_epoch": 3,
+  "validation_accuracy": 0.74,
+  "validation_loss": 0.17645691335201263,
+  "adapter_directory_bytes": 13606725,
+  "adapter_test": {
+    "accuracy": 0.73,
+    "correct": 146,
+    "total": 200,
+    "prompt_tokens_per_request": 541.215,
+    "prompt_tokens_total": 108243,
+    "predictions": [
+      {
+        "text": "I'm just wondering when my card will get here.",
+        "expected": "card_delivery_estimate",
+        "prediction": "card_arrival",
+        "exact_match": false,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "I need to cancel an incorrect transaction.",
+        "expected": "cancel_transfer",
+        "prediction": "cancel_transfer",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Why am I being charged when I withdraw cash?",
+        "expected": "cash_withdrawal_charge",
+        "prediction": "cash_withdrawal_charge",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I have paid by my card but payment is still its coming as pending. I think there is some issue please check and let me know when the status will complete.",
+        "expected": "pending_card_payment",
+        "prediction": "pending_card_payment",
+        "exact_match": true,
+        "prompt_tokens": 561
+      },
+      {
+        "text": "I no longer live at my address on file, how do I change it?",
+        "expected": "edit_personal_details",
+        "prediction": "reverting_card_payment?",
+        "exact_match": false,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "Where can I find the source of my available money?",
+        "expected": "verify_source_of_funds",
+        "prediction": "verify_source_of_funds",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "What are my remedies if I think I was charged twice for the same expense?",
+        "expected": "transaction_charged_twice",
+        "prediction": "transaction_charged_twice",
+        "exact_match": true,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "I want to choose a different PIN.",
+        "expected": "change_pin",
+        "prediction": "change_pin",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "I made a money transaction but the recipient can't see it",
+        "expected": "transfer_not_received_by_recipient",
+        "prediction": "transfer_not_received_by_recipient",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Can I link an existing card?",
+        "expected": "card_linking",
+        "prediction": "card_linking",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "What are the charges for US cards with top up.",
+        "expected": "top_up_by_card_charge",
+        "prediction": "top_up_by_card_charge",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "I asked for 100 but only got 20.",
+        "expected": "wrong_amount_of_cash_received",
+        "prediction": "wrong_amount_of_cash_received",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "What are your currency exchange fees?",
+        "expected": "exchange_charge",
+        "prediction": "exchange_charge",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "How long with my cash withdrawal stay pending for?",
+        "expected": "pending_cash_withdrawal",
+        "prediction": "pending_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Why is my card not working?",
+        "expected": "card_not_working",
+        "prediction": "card_not_working",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "My phone is lost.  What do I do to prevent someone from using the app?",
+        "expected": "lost_or_stolen_phone",
+        "prediction": "lost_or_stolen_phone",
+        "exact_match": true,
+        "prompt_tokens": 546
+      },
+      {
+        "text": "Why didn't my transfer go through?",
+        "expected": "failed_transfer",
+        "prediction": "failed_transfer",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "My salary is received in the form of GBP. Do I need to do anything specific to configure this?",
+        "expected": "receiving_money",
+        "prediction": "transfer_into_account",
+        "exact_match": false,
+        "prompt_tokens": 549
+      },
+      {
+        "text": "Who accepts my card?",
+        "expected": "card_acceptance",
+        "prediction": "card_acceptance",
+        "exact_match": true,
+        "prompt_tokens": 533
+      },
+      {
+        "text": "Balance hasn't been updated following a cheque or cash deposit",
+        "expected": "balance_not_updated_after_cheque_or_cash_deposit",
+        "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "How do I verify a top-up?",
+        "expected": "verify_top_up",
+        "prediction": "verify_top_up",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is there any limit to the amount I can add to a card at a time?",
+        "expected": "top_up_limits",
+        "prediction": "card_payment_limits",
+        "exact_match": false,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "The atm won't give my card back!",
+        "expected": "card_swallowed",
+        "prediction": "card_swallowed",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I still don't have my card after 2 weeks.  What should I do?",
+        "expected": "card_arrival",
+        "prediction": "card_not_working",
+        "exact_match": false,
+        "prompt_tokens": 546
+      },
+      {
+        "text": "It wants me to verify the top up. Why?",
+        "expected": "verify_top_up",
+        "prediction": "verify_top_up",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "How many disposable cards is the limit?",
+        "expected": "disposable_card_limits",
+        "prediction": "disposable_card_limits",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Can i get a single use virtual card",
+        "expected": "get_disposable_virtual_card",
+        "prediction": "getting_virtual_card",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "I may have a fraud charge on my debit statement.",
+        "expected": "direct_debit_payment_not_recognised",
+        "prediction": "direct_debit_payment_not_recognised",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "atm would not give me cash",
+        "expected": "declined_cash_withdrawal",
+        "prediction": "declined_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "for some reason I am having a problem with verifying my identity.",
+        "expected": "unable_to_verify_identity",
+        "prediction": "unable_to_verify_identity",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Can I use my Apple Watch to to top up?",
+        "expected": "apple_pay_or_google_pay",
+        "prediction": "supported_cards_and_currencies",
+        "exact_match": false,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "Why is it taking so long for my cash withdrawal to no longer show as pending?",
+        "expected": "pending_cash_withdrawal",
+        "prediction": "pending_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "I would like to close my account.",
+        "expected": "terminate_account",
+        "prediction": "terminate_account",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is there a transfer fee?",
+        "expected": "transfer_fee_charged",
+        "prediction": "transfer_fee_charged",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "Is there a fee for exchanging cash?",
+        "expected": "wrong_exchange_rate_for_cash_withdrawal",
+        "prediction": "exchange_charge",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "My account is blocked, how do I log in now",
+        "expected": "pin_blocked",
+        "prediction": "receiving_money",
+        "exact_match": false,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "How do I freeze my card? I think someone is using it to make a bunch of online transactions.",
+        "expected": "compromised_card",
+        "prediction": "compromised_card",
+        "exact_match": true,
+        "prompt_tokens": 549
+      },
+      {
+        "text": "why do your exchange rates change",
+        "expected": "exchange_rate",
+        "prediction": "exchange_rate",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "What will happen if I want to add money using an international card? Will I run into any fees?",
+        "expected": "top_up_by_card_charge",
+        "prediction": "top_up_by_card_charge",
+        "exact_match": true,
+        "prompt_tokens": 549
+      },
+      {
+        "text": "Someone has stolen my card. Even though I have my card with me, someone just made a 500£ cash withdrawal. Please help as soon as possible.",
+        "expected": "cash_withdrawal_not_recognised",
+        "prediction": "cash_withdrawal_not_recognised",
+        "exact_match": true,
+        "prompt_tokens": 562
+      },
+      {
+        "text": "For what reason was my transfer declined?",
+        "expected": "declined_transfer",
+        "prediction": "declined_transfer",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Are there fees for adding money using an international card",
+        "expected": "top_up_by_card_charge",
+        "prediction": "top_up_by_card_charge",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Can you tell me how to link one of your cards that I already have?",
+        "expected": "card_linking",
+        "prediction": "card_linking",
+        "exact_match": true,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "What countries are you currently in?",
+        "expected": "country_support",
+        "prediction": "country_support",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "How do I use contactless payments?",
+        "expected": "contactless_not_working",
+        "prediction": "contactless_not_working",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "My top-up has failed.",
+        "expected": "top_up_failed",
+        "prediction": "top_up_failed",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "I want one of those virtual cards!",
+        "expected": "getting_virtual_card",
+        "prediction": "getting_virtual_card",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Once my card expires, what should I do?",
+        "expected": "card_about_to_expire",
+        "prediction": "card_about_to_expire",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I received my American Express card, but I am having problems making it work with Apple pay.  Can you help me with this problem?",
+        "expected": "apple_pay_or_google_pay",
+        "prediction": "apple_pay_or_google_pay",
+        "exact_match": true,
+        "prompt_tokens": 556
+      },
+      {
+        "text": "My transaction needs to be canceled.",
+        "expected": "cancel_transfer",
+        "prediction": "cancel_transfer",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "how old do i need to be to get an account for myself",
+        "expected": "age_limit",
+        "prediction": "age_limit",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Why were there additional charges when transferring?",
+        "expected": "transfer_fee_charged",
+        "prediction": "transfer_fee_charged",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is there an exchange fee?",
+        "expected": "exchange_charge",
+        "prediction": "exchange_charge",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "Why was I charged a fee for withdrawing cash?",
+        "expected": "cash_withdrawal_charge",
+        "prediction": "cash_withdrawal_charge",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "There appears to have been a reversion in my top up",
+        "expected": "top_up_reverted",
+        "prediction": "top_up_reverted",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Explain what the pending payment means?",
+        "expected": "pending_card_payment",
+        "prediction": "pending_card_payment",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "What should I do to get transactions off of my account if I didn't make them?  My card must have been compromised and I need to freeze it asap!",
+        "expected": "card_payment_not_recognised",
+        "prediction": "compromised_card",
+        "exact_match": false,
+        "prompt_tokens": 562
+      },
+      {
+        "text": "Why am I being charged twice?",
+        "expected": "transaction_charged_twice",
+        "prediction": "transaction_charged_twice",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "I would like to know why my payment is still pending, can you help?",
+        "expected": "pending_transfer",
+        "prediction": "pending_card_payment",
+        "exact_match": false,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "How do I go forth on verifying my identity?",
+        "expected": "verify_my_identity",
+        "prediction": "verify_my_identity",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "May I choose between Visa and Mastercard?",
+        "expected": "visa_or_mastercard",
+        "prediction": "visa_or_mastercard",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I would like to delete my account please.",
+        "expected": "terminate_account",
+        "prediction": "terminate_account",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I did a top-up, but I'm not seeing it in my wallet yet.",
+        "expected": "topping_up_by_card",
+        "prediction": "pending_top_up",
+        "exact_match": false,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "Do I have to do an identity check?",
+        "expected": "why_verify_identity",
+        "prediction": "unable_to_verify_identity",
+        "exact_match": false,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "What foreign exchange rate will you use?",
+        "expected": "exchange_rate",
+        "prediction": "exchange_rate",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is there a top up limit for my account?",
+        "expected": "top_up_limits",
+        "prediction": "top_up_limits",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "When will my balance update after a transfer?",
+        "expected": "balance_not_updated_after_bank_transfer",
+        "prediction": "balance_not_updated_after_bank_transfer",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "What is the payment in my account that I did not do?",
+        "expected": "card_payment_not_recognised",
+        "prediction": "pending_card_payment",
+        "exact_match": false,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "How do I top-up using cash?",
+        "expected": "top_up_by_cash_or_cheque",
+        "prediction": "top_up_by_cash_or_cheque",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is a copy of the police report necessary for completing the report process?",
+        "expected": "lost_or_stolen_card",
+        "prediction": "request_refund",
+        "exact_match": false,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "Would it be possible to get another card?",
+        "expected": "getting_spare_card",
+        "prediction": "getting_spare_card",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "Tell me which cards and what currency is supported.",
+        "expected": "supported_cards_and_currencies",
+        "prediction": "supported_cards_and_currencies",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "This company sucks! Can you terminate my account?",
+        "expected": "terminate_account",
+        "prediction": "terminate_account",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "why isnt my account allowing transfers",
+        "expected": "beneficiary_not_allowed",
+        "prediction": "beneficiary_not_allowed",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "If my card is about to expire, do I need to order a new one?",
+        "expected": "card_about_to_expire",
+        "prediction": "card_about_to_expire",
+        "exact_match": true,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "Where can I find your locations?",
+        "expected": "country_support",
+        "prediction": "country_support",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "I've attempted to do a very standard transfer and have tried 5 times at this point. Can you tell me what the issue is? Is the system down?",
+        "expected": "failed_transfer",
+        "prediction": "failed_transfer",
+        "exact_match": true,
+        "prompt_tokens": 561
+      },
+      {
+        "text": "Help!  The atm won't give me my card back.",
+        "expected": "card_swallowed",
+        "prediction": "lost_or_stolen_card",
+        "exact_match": false,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "What is the reason that my card payment was cancelled?",
+        "expected": "reverted_card_payment?",
+        "prediction": "reverted_card_payment?",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "What us the fee to transfer money from my bank?",
+        "expected": "top_up_by_bank_transfer_charge",
+        "prediction": "transfer_fee_charged",
+        "exact_match": false,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "Can I be given a new passcode?",
+        "expected": "passcode_forgotten",
+        "prediction": "passcode_forgotten",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I couldn't do a transfer to an account",
+        "expected": "beneficiary_not_allowed",
+        "prediction": "failed_transfer",
+        "exact_match": false,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",
+        "expected": "pending_top_up",
+        "prediction": "top_up_failed",
+        "exact_match": false,
+        "prompt_tokens": 564
+      },
+      {
+        "text": "Something went wrong with my withdrawal. The amount of money isn't right.",
+        "expected": "wrong_amount_of_cash_received",
+        "prediction": "wrong_amount_of_cash_received",
+        "exact_match": true,
+        "prompt_tokens": 543
+      },
+      {
+        "text": "Hi. I'm a new customer to your system and I think something isn't working right - or maybe it is. Maybe you can confirm. I tried to top up today (my first time ever) and it's been stuck at \"pending\" for over an hour now. Is it supposed to do this or is there something wrong in the system?",
+        "expected": "pending_top_up",
+        "prediction": "pending_top_up",
+        "exact_match": true,
+        "prompt_tokens": 599
+      },
+      {
+        "text": "Ordered awhile back, what is the ETA in the US?",
+        "expected": "card_delivery_estimate",
+        "prediction": "order_physical_card",
+        "exact_match": false,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "why couldn't I get cash in the ATM?",
+        "expected": "declined_cash_withdrawal",
+        "prediction": "wrong_amount_of_cash_received",
+        "exact_match": false,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Where can you deliver cards?",
+        "expected": "order_physical_card",
+        "prediction": "getting_spare_card",
+        "exact_match": false,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "I need to know your exchange rates.",
+        "expected": "exchange_rate",
+        "prediction": "exchange_rate",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "I think there has been a purchase made that wasn't by me.",
+        "expected": "card_payment_not_recognised",
+        "prediction": "beneficiary_not_allowed",
+        "exact_match": false,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "Why was I not able to complete a transfer?",
+        "expected": "failed_transfer",
+        "prediction": "failed_transfer",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I need you to cancel a transfer that I made.  It is the wrong account number and the app won't let me stop the transaction.  Please stop it!",
+        "expected": "cancel_transfer",
+        "prediction": "cancel_transfer",
+        "exact_match": true,
+        "prompt_tokens": 562
+      },
+      {
+        "text": "Using an ATM caused me to incur an additional fee. Why?",
+        "expected": "cash_withdrawal_charge",
+        "prediction": "cash_withdrawal_charge",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "How can I get a physical card",
+        "expected": "order_physical_card",
+        "prediction": "order_physical_card",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "I cannot locate the card PIN.",
+        "expected": "get_physical_card",
+        "prediction": "get_physical_card",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "The see the rate applied to my transaction was wrong at the atm.",
+        "expected": "wrong_exchange_rate_for_cash_withdrawal",
+        "prediction": "wrong_exchange_rate_for_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "Can I change my currency from USD to EUR?",
+        "expected": "exchange_via_app",
+        "prediction": "exchange_via_app",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Why isn't my ID being verified?",
+        "expected": "unable_to_verify_identity",
+        "prediction": "unable_to_verify_identity",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is there a way to obtain a virtual card?",
+        "expected": "getting_virtual_card",
+        "prediction": "getting_virtual_card",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "when will i receive a US transfer",
+        "expected": "transfer_timing",
+        "prediction": "transfer_timing",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "Can I use this card at an ATM?",
+        "expected": "atm_support",
+        "prediction": "atm_support",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I topped up my account and even though it was confirmed at first, the money isn't there anymore! why did this happen, and where did my money go?",
+        "expected": "top_up_reverted",
+        "prediction": "topping_up_by_card",
+        "exact_match": false,
+        "prompt_tokens": 561
+      },
+      {
+        "text": "How come the ATM gave me less cash than what I asked for?",
+        "expected": "wrong_amount_of_cash_received",
+        "prediction": "wrong_amount_of_cash_received",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "Would like to use my card and need to activate it first.  Can you help me do this?",
+        "expected": "activate_my_card",
+        "prediction": "activate_my_card",
+        "exact_match": true,
+        "prompt_tokens": 549
+      },
+      {
+        "text": "I would like a refund for something I bought",
+        "expected": "request_refund",
+        "prediction": "request_refund",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "Am I able to choose my card?",
+        "expected": "visa_or_mastercard",
+        "prediction": "getting_spare_card",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "How can I get my physical card to work?",
+        "expected": "card_not_working",
+        "prediction": "order_physical_card",
+        "exact_match": false,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Help me find my card pin!",
+        "expected": "get_physical_card",
+        "prediction": "get_physical_card",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "My refund doesn't seem to be showing on my statement.",
+        "expected": "Refund_not_showing_up",
+        "prediction": "Refund_not_showing_up",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "I need to make a transfer, what will the fee be?",
+        "expected": "top_up_by_bank_transfer_charge",
+        "prediction": "transfer_fee_charged",
+        "exact_match": false,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Something is wrong with my payment account since it has been declined",
+        "expected": "declined_card_payment",
+        "prediction": "declined_card_payment",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "If you send me more cards, are there any charges?",
+        "expected": "getting_spare_card",
+        "prediction": "disposable_card_limits",
+        "exact_match": false,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "I would like to know any restrictions for the disposable cards.",
+        "expected": "disposable_card_limits",
+        "prediction": "disposable_card_limits",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Unknown direct deposit",
+        "expected": "direct_debit_payment_not_recognised",
+        "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+        "exact_match": false,
+        "prompt_tokens": 531
+      },
+      {
+        "text": "How do I interconvert between AUD and GBP?",
+        "expected": "exchange_via_app",
+        "prediction": "exchange_via_app",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I'm going to be away for awhile, can I have it add money automatically in certain intervals?",
+        "expected": "automatic_top_up",
+        "prediction": "automatic_top_up",
+        "exact_match": true,
+        "prompt_tokens": 548
+      },
+      {
+        "text": "What is the number of days I have to wait for my Europe transfer?",
+        "expected": "transfer_timing",
+        "prediction": "transfer_timing",
+        "exact_match": true,
+        "prompt_tokens": 543
+      },
+      {
+        "text": "Help me locate the nearest ATM.",
+        "expected": "atm_support",
+        "prediction": "atm_support",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "I tried taking money from the ATM but no money came out, but the transaction is still pending? How is this possible?",
+        "expected": "pending_cash_withdrawal",
+        "prediction": "pending_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 553
+      },
+      {
+        "text": "Does my PIN come with my card?",
+        "expected": "get_physical_card",
+        "prediction": "get_physical_card",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Can you please check why I am having this extra fee on my statement.",
+        "expected": "extra_charge_on_statement",
+        "prediction": "extra_charge_on_statement",
+        "exact_match": true,
+        "prompt_tokens": 543
+      },
+      {
+        "text": "When I top up what are the amoutn limits.",
+        "expected": "top_up_limits",
+        "prediction": "top_up_limits",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Help me reset the passcode.",
+        "expected": "passcode_forgotten",
+        "prediction": "passcode_forgotten",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "How come my cash deposit is not showing up. This can't be right. There must be some mistake. Where did my cash go. You better not have lost it as I need this money asap.",
+        "expected": "balance_not_updated_after_cheque_or_cash_deposit",
+        "prediction": "balance_not_updated_after_cheque_or_cash_deposit",
+        "exact_match": true,
+        "prompt_tokens": 570
+      },
+      {
+        "text": "My contactless payments have not been completed successfully.",
+        "expected": "contactless_not_working",
+        "prediction": "direct_debit_payment_not_recognised",
+        "exact_match": false,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I need to cancel my card that got stolen a little while ago. Someone has already taken some money out and I don't want them to take anymore. Can you please do that?",
+        "expected": "cash_withdrawal_not_recognised",
+        "prediction": "declined_cash_withdrawal",
+        "exact_match": false,
+        "prompt_tokens": 565
+      },
+      {
+        "text": "This rate is too low. Are you sure your using the right exchange rate.",
+        "expected": "card_payment_wrong_exchange_rate",
+        "prediction": "card_payment_wrong_exchange_rate",
+        "exact_match": true,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "How come I can't take money out of the ATM?",
+        "expected": "declined_cash_withdrawal",
+        "prediction": "declined_cash_withdrawal",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "I am attempting to make a purchase online, but my card is not working.  I know there are funds available, is this an issue on the banks end?",
+        "expected": "reverted_card_payment?",
+        "prediction": "declined_cash_withdrawal",
+        "exact_match": false,
+        "prompt_tokens": 561
+      },
+      {
+        "text": "I'm having a problem with a money transfer.  I sent some money to a friend a couple of hours ago, and they haven't received it yet.  Why hasn't it gotten to them? How long do transfers need to go through?",
+        "expected": "transfer_not_received_by_recipient",
+        "prediction": "transfer_not_received_by_recipient",
+        "exact_match": true,
+        "prompt_tokens": 578
+      },
+      {
+        "text": "How do I top up? Can I use my apple watch?",
+        "expected": "apple_pay_or_google_pay",
+        "prediction": "apple_pay_or_google_pay",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Tell me why my virtual disposable card won't work.",
+        "expected": "virtual_card_not_working",
+        "prediction": "disposable_card_limits",
+        "exact_match": false,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "Why can't I see my topup in my wallet anymore?",
+        "expected": "topping_up_by_card",
+        "prediction": "top_up_reverted",
+        "exact_match": false,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Can I freeze my card right now?",
+        "expected": "compromised_card",
+        "prediction": "card_about_to_expire",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Is using my card free?",
+        "expected": "card_payment_fee_charged",
+        "prediction": "card_payment_not_recognised",
+        "exact_match": false,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "How do the disposable cards work?",
+        "expected": "get_disposable_virtual_card",
+        "prediction": "get_disposable_virtual_card",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "I had made a transfer but its still pending.",
+        "expected": "pending_transfer",
+        "prediction": "pending_transfer",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I think someone got my card details and used it because there are transactions i don't recognize. What do I do now?",
+        "expected": "compromised_card",
+        "prediction": "declined_cash_withdrawal",
+        "exact_match": false,
+        "prompt_tokens": 553
+      },
+      {
+        "text": "I need to edit the personal details section of my account",
+        "expected": "edit_personal_details",
+        "prediction": "edit_personal_details",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "What is the fee on my card payment?",
+        "expected": "card_payment_fee_charged",
+        "prediction": "card_payment_fee_charged",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "Why won't my card show up on the app?",
+        "expected": "card_linking",
+        "prediction": "card_linking",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "I need a disposable virtual card, how do I get one?",
+        "expected": "get_disposable_virtual_card",
+        "prediction": "get_disposable_virtual_card",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Is GBP a supported currency?",
+        "expected": "receiving_money",
+        "prediction": "fiat_currency_support",
+        "exact_match": false,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "card is lost, please help",
+        "expected": "lost_or_stolen_card",
+        "prediction": "lost_or_stolen_card",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "I would like use the bank transfer, but I don't understand the process, can you please explain, topping up?",
+        "expected": "transfer_into_account",
+        "prediction": "topping_up_by_card",
+        "exact_match": false,
+        "prompt_tokens": 552
+      },
+      {
+        "text": "I tried to use my card to top up but all of the money has disappeared.",
+        "expected": "topping_up_by_card",
+        "prediction": "topping_up_by_card",
+        "exact_match": true,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "How many cards can I have for one account?",
+        "expected": "getting_spare_card",
+        "prediction": "order_physical_card",
+        "exact_match": false,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I need help. I asked for a refund from a merchant a while ago, but I have not gotten my money back. I keep checking my account, but nothing is showing up. What should I do now?",
+        "expected": "Refund_not_showing_up",
+        "prediction": "Refund_not_showing_up",
+        "exact_match": true,
+        "prompt_tokens": 571
+      },
+      {
+        "text": "What do you need to verify my identity?",
+        "expected": "verify_my_identity",
+        "prediction": "verify_my_identity",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "why was my transfer declined",
+        "expected": "declined_transfer",
+        "prediction": "declined_transfer",
+        "exact_match": true,
+        "prompt_tokens": 533
+      },
+      {
+        "text": "I've just come back from an eating holiday in the USA and Canada and have SO many pending and duplicated transactions on my account.  I think there is something wrong, can you look in to it please?",
+        "expected": "transaction_charged_twice",
+        "prediction": "pending_card_payment",
+        "exact_match": false,
+        "prompt_tokens": 570
+      },
+      {
+        "text": "I had a payment that I made and it's been some amount of time and would like to know when it's suppose to go though.",
+        "expected": "pending_card_payment",
+        "prediction": "pending_card_payment",
+        "exact_match": true,
+        "prompt_tokens": 556
+      },
+      {
+        "text": "Why can't I activate my card?",
+        "expected": "activate_my_card",
+        "prediction": "activate_my_card",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Why was my payment reversed?",
+        "expected": "reverted_card_payment?",
+        "prediction": "top_up_reverted",
+        "exact_match": false,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "Can you help me reset my password?",
+        "expected": "passcode_forgotten",
+        "prediction": "passcode_forgotten",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Has my top up been reverted?",
+        "expected": "top_up_reverted",
+        "prediction": "top_up_reverted",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "Why did the disposable virtual card which I used to pay a gym subscription get denied?",
+        "expected": "virtual_card_not_working",
+        "prediction": "disposable_card_limits",
+        "exact_match": false,
+        "prompt_tokens": 545
+      },
+      {
+        "text": "Can I use my card anywere?",
+        "expected": "card_acceptance",
+        "prediction": "atm_support",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Where do I change my PIN?",
+        "expected": "change_pin",
+        "prediction": "change_pin",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "Are there any specific ATMs that this card can be used at?",
+        "expected": "atm_support",
+        "prediction": "atm_support",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "I was mugged yesterday and they took everything.  I can't access my app.  What are my next steps?",
+        "expected": "lost_or_stolen_phone",
+        "prediction": "compromised_card",
+        "exact_match": false,
+        "prompt_tokens": 553
+      },
+      {
+        "text": "How long will it take to activate my new card?",
+        "expected": "activate_my_card",
+        "prediction": "activate_my_card",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "Can I exchange to EUR?",
+        "expected": "fiat_currency_support",
+        "prediction": "exchange_via_app",
+        "exact_match": false,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "I would like some help getting a refund back from a seller. It still isn't showing up on my statement and I requested this a long time ago. I'm not sure why it's not returned yet. Can you assist me in getting this money back?",
+        "expected": "Refund_not_showing_up",
+        "prediction": "Refund_not_showing_up",
+        "exact_match": true,
+        "prompt_tokens": 580
+      },
+      {
+        "text": "How long does a card delivery take?",
+        "expected": "card_arrival",
+        "prediction": "card_delivery_estimate",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "My card doesn't accept any transaction at all. What's wrong??",
+        "expected": "card_not_working",
+        "prediction": "compromised_card",
+        "exact_match": false,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "Can you explain what this random $1 charge is?",
+        "expected": "extra_charge_on_statement",
+        "prediction": "extra_charge_on_statement",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "Why don't I have my transfer?",
+        "expected": "balance_not_updated_after_bank_transfer",
+        "prediction": "transfer_not_received_by_recipient",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Which country's currency do you support?",
+        "expected": "fiat_currency_support",
+        "prediction": "supported_cards_and_currencies",
+        "exact_match": false,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "I could not do a transfer because it was declined",
+        "expected": "declined_transfer",
+        "prediction": "declined_transfer",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "Which outlets accept my card?",
+        "expected": "card_acceptance",
+        "prediction": "card_acceptance",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "How do I get the contactless feature to work for my card?",
+        "expected": "contactless_not_working",
+        "prediction": "contactless_not_working",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "I've tried looking for the auto-top up option on your website and I can't seem to find it. Can you help me?",
+        "expected": "automatic_top_up",
+        "prediction": "automatic_top_up",
+        "exact_match": true,
+        "prompt_tokens": 555
+      },
+      {
+        "text": "Which cards and currencies do you support?",
+        "expected": "supported_cards_and_currencies",
+        "prediction": "supported_cards_and_currencies",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Can I top up with a cheque?",
+        "expected": "top_up_by_cash_or_cheque",
+        "prediction": "top_up_by_cash_or_cheque",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "How can I transfer money from an outside bank?",
+        "expected": "transfer_into_account",
+        "prediction": "transfer_into_account",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "My ATM got stuck and I'm not sure what to do.",
+        "expected": "card_swallowed",
+        "prediction": "atm_support",
+        "exact_match": false,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "Is there a way to know when my card will arrive?",
+        "expected": "card_arrival",
+        "prediction": "card_arrival",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Why isn't my transfer not going through? I keep getting an error message.",
+        "expected": "beneficiary_not_allowed",
+        "prediction": "failed_transfer",
+        "exact_match": false,
+        "prompt_tokens": 544
+      },
+      {
+        "text": "I need to do a refund",
+        "expected": "request_refund",
+        "prediction": "request_refund",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "i transfered however its still pending",
+        "expected": "pending_transfer",
+        "prediction": "pending_transfer",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "What countries do you support?",
+        "expected": "country_support",
+        "prediction": "country_support",
+        "exact_match": true,
+        "prompt_tokens": 534
+      },
+      {
+        "text": "Why did I need to verfiy my identity?",
+        "expected": "why_verify_identity",
+        "prediction": "why_verify_identity",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "What do I need to verify my identity",
+        "expected": "verify_my_identity",
+        "prediction": "verify_my_identity",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "Can I verify the source of my funds?",
+        "expected": "verify_source_of_funds",
+        "prediction": "verify_source_of_funds",
+        "exact_match": true,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "I used my card for a purchase and was charged a fee",
+        "expected": "card_payment_fee_charged",
+        "prediction": "card_payment_fee_charged",
+        "exact_match": true,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "What can you do to unblock my pin?",
+        "expected": "pin_blocked",
+        "prediction": "pin_blocked",
+        "exact_match": true,
+        "prompt_tokens": 538
+      },
+      {
+        "text": "I want to change my address.",
+        "expected": "edit_personal_details",
+        "prediction": "edit_personal_details",
+        "exact_match": true,
+        "prompt_tokens": 535
+      },
+      {
+        "text": "Do you work with all fiat currencies?",
+        "expected": "fiat_currency_support",
+        "prediction": "fiat_currency_support",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "I believe my card has been stolen, what can I do about this situation? It's urgent.",
+        "expected": "lost_or_stolen_card",
+        "prediction": "lost_or_stolen_card",
+        "exact_match": true,
+        "prompt_tokens": 548
+      },
+      {
+        "text": "Is it possible to deposit money in GBP?",
+        "expected": "receiving_money",
+        "prediction": "fiat_currency_support",
+        "exact_match": false,
+        "prompt_tokens": 537
+      },
+      {
+        "text": "How can I check the exchange rate applied to my transaction?",
+        "expected": "card_payment_wrong_exchange_rate",
+        "prediction": "exchange_rate",
+        "exact_match": false,
+        "prompt_tokens": 540
+      },
+      {
+        "text": "Why did my top up not work?",
+        "expected": "top_up_failed",
+        "prediction": "top_up_failed",
+        "exact_match": true,
+        "prompt_tokens": 536
+      },
+      {
+        "text": "The rate for a currency exchange was wrong when I bought something.",
+        "expected": "card_payment_wrong_exchange_rate",
+        "prediction": "card_payment_wrong_exchange_rate",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "my phone is gone",
+        "expected": "lost_or_stolen_phone",
+        "prediction": "lost_or_stolen_phone",
+        "exact_match": true,
+        "prompt_tokens": 532
+      },
+      {
+        "text": "I have a 1 euro fee on my statement.",
+        "expected": "extra_charge_on_statement",
+        "prediction": "extra_charge_on_statement",
+        "exact_match": true,
+        "prompt_tokens": 539
+      },
+      {
+        "text": "I want to top up using cash, where can I do that?",
+        "expected": "top_up_by_cash_or_cheque",
+        "prediction": "top_up_by_cash_or_cheque",
+        "exact_match": true,
+        "prompt_tokens": 542
+      },
+      {
+        "text": "How old do my kids have to be to use your service?",
+        "expected": "age_limit",
+        "prediction": "age_limit",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "My payment has been declined, I thought this issue was fixed!",
+        "expected": "declined_card_payment",
+        "prediction": "declined_card_payment",
+        "exact_match": true,
+        "prompt_tokens": 541
+      },
+      {
+        "text": "reason i need to verify top up",
+        "expected": "verify_top_up",
+        "prediction": "verify_top_up",
+        "exact_match": true,
+        "prompt_tokens": 535
+      }
+    ]
+  }
+}

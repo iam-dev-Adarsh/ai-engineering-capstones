@@ -37,4 +37,5 @@ records each source run.
 - [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](sources/swe-bench-paper.md)
 - [Synthetic report A: fixed tool-agent benchmark](sources/synthetic-metric-report-a.md)
 - [Synthetic report B: fixed tool-agent benchmark](sources/synthetic-metric-report-b.md)
+- [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](sources/tau-bench-paper.md)
 <!-- GENERATED PAGES END -->

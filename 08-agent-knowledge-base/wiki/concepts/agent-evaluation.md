@@ -70,3 +70,17 @@ updated: 2026-12-08
 - **Source date:** 2024-11-11
 - **Source:** [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../sources/swe-bench-paper.md).
 - **Scope:** The benchmark's task definition.
+
+### policy-guided-interaction
+
+- **Claim:** Tau-bench simulates conversations between a user and an agent with domain-specific tools and policy guidelines.
+- **Source date:** 2024-06-17
+- **Source:** [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](../sources/tau-bench-paper.md).
+- **Scope:** The benchmark design described in the paper.
+
+### pass-k-reliability
+
+- **Claim:** The benchmark compares the final database state with an annotated goal state and proposes pass^k to assess consistency over repeated trials.
+- **Source date:** 2024-06-17
+- **Source:** [Tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](../sources/tau-bench-paper.md).
+- **Scope:** The paper's evaluation method.

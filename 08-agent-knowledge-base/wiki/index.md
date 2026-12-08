@@ -33,4 +33,5 @@ records each source run.
 - [ReAct: Synergizing Reasoning and Acting in Language Models](sources/react-paper.md)
 - [Uniform Resource Identifiers](sources/sqlite-read-only-uris.md)
 - [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](sources/swe-agent-paper.md)
+- [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](sources/swe-bench-paper.md)
 <!-- GENERATED PAGES END -->

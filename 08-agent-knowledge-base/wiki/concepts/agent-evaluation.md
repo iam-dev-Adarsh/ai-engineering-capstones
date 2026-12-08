@@ -56,3 +56,17 @@ updated: 2026-12-08
 - **Source date:** 2024-11-11
 - **Source:** [SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering](../sources/swe-agent-paper.md).
 - **Scope:** The SWE-agent evaluation setting.
+
+### benchmark-scope
+
+- **Claim:** The paper describes SWE-bench as 2,294 software engineering problems from real GitHub issues and pull requests across 12 Python repositories.
+- **Source date:** 2024-11-11
+- **Source:** [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../sources/swe-bench-paper.md).
+- **Scope:** The dataset described in arXiv version 3.
+
+### task-definition
+
+- **Claim:** For each SWE-bench task, a model receives a codebase and issue description and is asked to edit the codebase to address the issue.
+- **Source date:** 2024-11-11
+- **Source:** [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](../sources/swe-bench-paper.md).
+- **Scope:** The benchmark's task definition.
